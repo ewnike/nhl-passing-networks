@@ -1,7 +1,7 @@
 # Learning Guide: Machine Learning, Computer Vision, and Homography in Our NHL Project
 
-**Project:** NHL Puck Tracking & Passing Networks  
-**Date:** 2026-10-22  
+**Project:** NHL Puck Tracking & Passing Networks
+**Date:** 2026-10-22
 **Learning focus:** Connecting Python, machine learning, computer vision, RANSAC, and linear algebra to the G01 experiment
 
 In fact, our NHL project brings together three related but distinct areas:
@@ -30,7 +30,7 @@ results = model.predict(source="frame_0010.jpg")
 The model receives an image and predicts **56 indexed landmark locations**, along with confidence values. In our actual pilot script, the image is loaded from the G01 frames directory.
 
 ```python
-keypoints.xy    # Predicted image coordinates in pixels
+keypoints.xy  # Predicted image coordinates in pixels
 keypoints.conf  # Confidence for each predicted landmark
 ```
 
@@ -143,7 +143,7 @@ Conceptually, it:
 Our script uses:
 
 ```python
-ransacReprojThreshold=5.0  # Pixels, for rink-to-image estimation
+ransacReprojThreshold = 5.0  # Pixels, for rink-to-image estimation
 ```
 
 This threshold is a criterion for geometric agreement, **not** a threshold on YOLO confidence.
