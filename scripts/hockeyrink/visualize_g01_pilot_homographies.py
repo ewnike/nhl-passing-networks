@@ -23,7 +23,6 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-
 BASE = Path("local_artifacts/flohockey/swiss_nl_2026_finals/G01")
 
 RESULTS = BASE / "homography_experiment_05" / "pilot_homographies.json"
