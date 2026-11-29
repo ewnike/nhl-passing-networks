@@ -1,0 +1,37 @@
+{
+  "game": "G06",
+  "period": "P1",
+  "piece": "05",
+  "source": "user_direct_observation",
+  "start_game_clock": "07:18",
+  "end_game_clock": "00:11",
+  "count_passes_piece05": 58,
+  "count_passes_cumulative": 172,
+  "piece05_outcome_counts": {
+    "completed": 45,
+    "unknown": 10,
+    "incomplete": 3
+  },
+  "cumulative_outcome_counts": {
+    "completed": 141,
+    "unknown": 17,
+    "incomplete": 12,
+    "deflected": 2
+  },
+  "action_rows": 88,
+  "lineup_checkpoints": 12,
+  "review_flags": 13,
+  "provisional_edge_pairs": 102,
+  "previous_preview_sha256": "27c1040356d2bc3c447e7ffe90e98c474ab6aca8350be8b9dd7dc3077737b025",
+  "file_sha256": {
+    "G06_P1_possession_sequence_piece05_v1.csv": "dd9b21463f9a9a3661929c940f278e624cf7d0aa7aba1af8189471cec6155bdd",
+    "G06_P1_passing_spatial_piece05_v1.csv": "6f3e330fbe64d11e876fefc48f64c5a24c1eca373b8e6c87684da7060a274bcf",
+    "G06_P1_provisional_passing_edges_through_piece05_v1.csv": "4ff984bc205db5e9138cec86baf0a96b858a97e46dfd36470ded3ded1df27f10",
+    "G06_P1_lineup_checkpoints_piece05_v1.csv": "1b02d88e1f43f9f4bcf0ade999e8bce13bb327dee111946d9d89c75b83855abe",
+    "G06_P1_piece05_transcription_coverage_v1.csv": "b99a619718bfe93fbd5153f760c67191869aedaaf6b5f2f9d890509fef0d0cfb",
+    "G06_P1_passing_events_v1_PREVIEW_PIECES01_02_03A_03B_04_05.csv": "72ce8573fc2d4536b7d631ca3e39a106c22ebc03a1a5ad6393d997ad1aa546ff",
+    "G06_P1_passing_events_piece05_candidates_v1.csv": "facf2bdff94e7cdbf2bd774e32b4fb3a2d2e7ef8b9eb6f5ec77e45fbff1a42e7",
+    "README_PIECE05.md": "9e5ba075bf5165bd4de20281a4ee7070ba32bc46e50150ddd6b3fd31a05891fc",
+    "G06_P1_piece05_review_flags_v1.csv": "b9596346497fd91318a1a429ecc3b96b218420f375494e798409f3479a9c4a62"
+  }
+}

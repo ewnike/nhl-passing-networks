@@ -1,0 +1,14 @@
+issue_id,research_game_id,period,piece,game_clock_as_narrated,film_clock_as_narrated,priority,issue,resolution_status,notes
+05-01,G06,P1,05,06:06,,high,FRI #19 non-roster receiver,pending,Original text says F93 -> F19; G06 FRI dressed-player lookup has no #19. Do not replace automatically or assign SIHF ID; could be shorthand typo or team/jersey confusion.
+05-02,G06,P1,05,03:37,29:40 vs 29:07,high,Film timeline reverses across icing,pending,"Icing stoppage at 03:37/29:40, restart same game clock at 03:37/29:07 (film decreases); subsequent 03:34 pass at 29:37. Preserve all and verify against video."
+05-03,G06,P1,05,00:43.4,35:29,high,Identical film clocks for stoppage and restart,pending,00:43.4 icing stoppage and 00:43.4 restart both tagged 35:29; cannot represent elapsed stoppage duration. Video check needed.
+05-04,G06,P1,05,07:18–06:06,,medium,Unlogged substitutions after 07:18,pending,"Several players named after start (FRI #27,#22,#17,#21,#3,#93) do not appear in initial FRI lineup. Do not automatically exclude them due to unseen line changes."
+05-05,G06,P1,05,04:33–04:00,,medium,Unlogged HCD line changes,pending,"HCD #57,#93,#15,#19,#77 appear after 05:29 lineup without explicit substitution times. Do not treat on-ice status as continuous."
+05-06,G06,P1,05,02:34–02:33,,medium,HCD defense pair appears without recorded change,pending,"HCD #77 and #57 appear although neither in 03:25 lineup; keep both observations, no inferred shift times."
+05-07,G06,P1,05,01:22,,medium,HCD #93 absent from preceding lineup,pending,"Reported H18 -> H93, but HCD #93 absent from named 01:55 five. This is not proof of an incorrect pass; shifts may have changed."
+05-08,G06,P1,05,00:23,,medium,HCD #72 absent from 00:43.4 lineup,pending,"Reported H6 touch pass to H72 although 00:43.4 lineup is H44,38,6,19,15; a substitution is unlogged."
+05-09,G06,P1,05,05:04,,low,H38->H25 geographic phrase ambiguous,pending,"""H38 pass to H25 SW point cross ice to NE neutral zone"" leaves location of H25 and trajectory uncertain."
+05-10,G06,P1,05,05:50,,medium,H44 -> H77 followed by shot,pending,Clarify whether H77 was the shooter and how the rebound/save sequence proceeds; do not infer goals or passes from shot.
+05-11,G06,P1,05,03:26,,medium,F22 centering attempt unclear,pending,Reception by F17 and puck outcome not stated; candidate remains unknown rather than completed.
+05-12,G06,P1,05,07:05,,medium,F5 -> F77 D2D attempt lacks outcome,pending,No controlled reception recorded. Do not classify completed without review.
+05-13,G06,P1,05,00:11,,medium,Period end not covered,pending,"Narration stops at 00:11 remaining, not 00:00. Do not count P1 as fully transcribed."
