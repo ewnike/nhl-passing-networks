@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "audit_name": "HockeyRink landmark correspondence audit, pilot",
+  "note": "Preserve source annotations unchanged. These are researcher observations and hypotheses, not authoritative corrections from the HockeyRink authors.",
+  "dictionary_geometry": {
+    "current_project_convention": "5 cm hash-mark stripe center at nominal 4.50 m faceoff-circle intersection",
+    "circle_center_horizontal_offset_m": 0.875,
+    "affected_dictionary_ids": [10, 11, 12, 13, 16, 17, 18, 19, 36, 37, 38, 39, 42, 43, 44, 45],
+    "status": "adopted_project_convention_not_independently_validated_against_all_source_annotations"
+  },
+  "frames": [
+    {
+      "frame_id": "8d4fe67c-6528-4fbb-a8e5-860c2b650cfc",
+      "image": "local_artifacts/hockeyrink_test/experiment_3_samples/8d4fe67c-6528-4fbb-a8e5-860c2b650cfc.jpg",
+      "annotation": "local_artifacts/hockeyrink_test/experiment_3_samples/8d4fe67c-6528-4fbb-a8e5-860c2b650cfc.txt",
+      "residual_csv": "local_artifacts/hockeyrink_test/experiment_3_results_circle_center/8d4fe67c-6528-4fbb-a8e5-860c2b650cfc/landmark_residuals.csv",
+      "projection_basis": "post_16_hashmark_circle_center_revision",
+      "review_summary": "Human visual audit identified suspected one-slot keypoint ID displacement in western goal-line/trapezoid region. A separate in-memory relabeling reduced all-point mean reprojection error from 46.2537 to 20.7953 px after refitting; this is not independent validation."
+    },
+    {
+      "frame_id": "0016cbde-770d-4d43-88ea-676d2f5f5f48",
+      "image": "local_artifacts/hockeyrink_test/training_sample/0016cbde-770d-4d43-88ea-676d2f5f5f48.jpg",
+      "annotation": "local_artifacts/hockeyrink_test/training_sample/0016cbde-770d-4d43-88ea-676d2f5f5f48.txt",
+      "residual_csv": "local_artifacts/hockeyrink_test/spatial_residuals/landmark_residuals.csv",
+      "projection_basis": "original_pre_16_hashmark_circle_center_revision",
+      "review_summary": "Eastern faceoff circle numbering largely appears consistent. KP-48 overlaps a helmet near expected goal-line/board intersection, KP-49 may be knee-occluded; KP-44 annotation is visible but overlay text clipped. The displayed historic projection uses the previous dictionary geometry."
+    }
+  ],
+  "issues": [
+    {"frame_id":"8d4fe67c-6528-4fbb-a8e5-860c2b650cfc","kp_id":2,"issue_type":"suspected_id_shift","review_status":"human_flagged_provisional","proposed_kp_id":3,"note":"Source slot KP-02 is labeled visible but appears to mark physical KP-03; intended KP-02 may be out of view."},
+    {"frame_id":"8d4fe67c-6528-4fbb-a8e5-860c2b650cfc","kp_id":3,"issue_type":"suspected_id_shift","review_status":"human_flagged_provisional","proposed_kp_id":4,"note":"Source KP-03 appears to mark physical KP-04."},
+    {"frame_id":"8d4fe67c-6528-4fbb-a8e5-860c2b650cfc","kp_id":4,"issue_type":"suspected_id_shift","review_status":"human_flagged_provisional","proposed_kp_id":5,"note":"Source KP-04 appears to mark physical KP-05."},
+    {"frame_id":"8d4fe67c-6528-4fbb-a8e5-860c2b650cfc","kp_id":5,"issue_type":"suspected_id_shift","review_status":"human_flagged_provisional","proposed_kp_id":6,"note":"Source KP-05 appears to mark physical KP-06."},
+    {"frame_id":"8d4fe67c-6528-4fbb-a8e5-860c2b650cfc","kp_id":6,"issue_type":"visibility_discrepancy","review_status":"human_flagged_provisional","proposed_kp_id":null,"note":"Source slot KP-06 is absent, although the physical KP-06 feature appears marked in source KP-05's position. Do not invent a new pixel location."},
+    {"frame_id":"0016cbde-770d-4d43-88ea-676d2f5f5f48","kp_id":48,"issue_type":"possible_occlusion_or_misplacement","review_status":"human_flagged_provisional","proposed_kp_id":null,"note":"Annotation overlays a player's helmet near east goal-line / north-board intersection; visibility=2 in source file. Exact true location not independently resolved."},
+    {"frame_id":"0016cbde-770d-4d43-88ea-676d2f5f5f48","kp_id":49,"issue_type":"possible_occlusion","review_status":"needs_further_visual_verification","proposed_kp_id":null,"note":"Player's knee/leg may obscure east trapezoid / north goal-line junction. Dataset slot ID is known but landmark placement remains unverified."},
+    {"frame_id":"0016cbde-770d-4d43-88ea-676d2f5f5f48","kp_id":44,"issue_type":"overlay_label_clipped","review_status":"visually_plausible","proposed_kp_id":null,"note":"Green annotation on hash mark appears correct; overlay text clipping prevents identifying the ID by reading the displayed label alone. CSV confirms source slot is KP-44."},
+    {"frame_id":"0016cbde-770d-4d43-88ea-676d2f5f5f48","kp_id":43,"issue_type":"reviewed_landmark","review_status":"visually_plausible","proposed_kp_id":null,"note":"Human inspection found KP-43 correctly numbered and placed. Residual disagreement does not itself prove a labeling error."}
+  ]
+}

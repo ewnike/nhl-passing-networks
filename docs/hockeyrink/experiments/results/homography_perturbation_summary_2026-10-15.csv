@@ -1,0 +1,3 @@
+test_id,fitting_landmark_ids,matrix_rank,condition_number_normalized_A,perturbed_landmark_id,perturbed_coordinate,perturbation_px,withheld_landmark_id,predicted_before_x_px,predicted_before_y_px,predicted_after_x_px,predicted_after_y_px,prediction_movement_px,heldout_error_before_px,heldout_error_after_px,heldout_error_change_px
+B,37;38;40;42;49,8,47.651,37,image_pixel_x,1.0,44,1876.215,929.7656,1876.163,930.8621,1.097728967666626,15.884569597811206,16.006006213405453,0.121436615594247
+C,37;38;40;42;43,8,86.062,37,image_pixel_x,1.0,44,1976.2396,955.7254,1974.6407,955.43243,1.6254962682724,88.1979529299552,86.58497482190755,-1.61297810804765
