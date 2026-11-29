@@ -1,0 +1,6 @@
+
+name: fiftyone_g02_qc_identity_review
+version: 0.1.0
+description: Audited G02 player identity corrections on the isolated QC dataset
+operators:
+  - review_g02_qc_identity

@@ -1,0 +1,5 @@
+name: fiftyone_g01_qc_selection_diagnostic
+version: 1.0.0
+description: Read-only G01 QC patch selection diagnostic
+operators:
+  - inspect_qc_selection

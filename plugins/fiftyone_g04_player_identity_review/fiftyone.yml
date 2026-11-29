@@ -1,0 +1,5 @@
+name: fiftyone_g04_player_identity_review
+description: Local G04 player identity annotation
+version: 1.0.0
+operators:
+  - review_g04_player

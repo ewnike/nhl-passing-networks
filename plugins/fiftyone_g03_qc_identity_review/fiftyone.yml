@@ -1,0 +1,6 @@
+
+name: fiftyone_g03_qc_identity_review
+version: 0.1.0
+description: Audited G03 player identity corrections on the isolated QC dataset
+operators:
+  - review_g03_qc_identity
