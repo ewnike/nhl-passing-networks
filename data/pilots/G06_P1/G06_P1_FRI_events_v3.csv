@@ -1,0 +1,42 @@
+team_event_no,game,period,team,team_id,game_clock,game_elapsed_sec,video_clock,video_seconds,jersey,player_name,sihf_player_id,role_from_roster,action,source,review_status,evidence_note
+1,G06,1,FRI,103138,20:00,0,00:03,3,3,Kapla Michael,348075,D,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Starting five video time updated from prior 00:00 initialization marker to newly reported 00:03.
+2,G06,1,FRI,103138,20:00,0,00:03,3,17,Biasca Attilio,317108,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Starting five video time updated from prior 00:00 initialization marker to newly reported 00:03.
+3,G06,1,FRI,103138,20:00,0,00:03,3,21,Borgström Henrik,348076,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Starting five video time updated from prior 00:00 initialization marker to newly reported 00:03.
+4,G06,1,FRI,103138,20:00,0,00:03,3,22,Bertschy Christoph,150352,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Starting five video time updated from prior 00:00 initialization marker to newly reported 00:03.
+5,G06,1,FRI,103138,20:00,0,00:03,3,27,Rathgeb Yannick,160741,D,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Starting five video time updated from prior 00:00 initialization marker to newly reported 00:03.
+6,G06,1,FRI,103138,19:38,22,00:25,25,17,Biasca Attilio,317108,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+7,G06,1,FRI,103138,19:38,22,00:25,25,97,Marchon Nathan,158205,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+8,G06,1,FRI,103138,19:34,26,00:29,29,21,Borgström Henrik,348076,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+9,G06,1,FRI,103138,19:34,26,00:29,29,9,Sörensen Marcus,340142,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+10,G06,1,FRI,103138,19:32,28,00:32,32,22,Bertschy Christoph,150352,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+11,G06,1,FRI,103138,19:32,28,00:32,32,27,Rathgeb Yannick,160741,D,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+12,G06,1,FRI,103138,19:32,28,00:32,32,12,Nemeth Patrik,343177,D,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+13,G06,1,FRI,103138,19:32,28,00:32,32,32,Wallmark Lucas,340149,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+14,G06,1,FRI,103138,19:21,39,00:44,44,3,Kapla Michael,348075,D,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+15,G06,1,FRI,103138,19:21,39,00:44,44,7,Jecker Benoit,154133,D,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+16,G06,1,FRI,103138,18:43,77,01:20,80,7,Jecker Benoit,154133,D,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+17,G06,1,FRI,103138,18:43,77,01:20,80,12,Nemeth Patrik,343177,D,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+18,G06,1,FRI,103138,18:43,77,01:20,80,32,Wallmark Lucas,340149,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+19,G06,1,FRI,103138,18:43,77,01:20,80,97,Marchon Nathan,158205,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+20,G06,1,FRI,103138,18:42,78,01:21,81,5,Seiler Simon,155564,D,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+21,G06,1,FRI,103138,18:42,78,01:21,81,61,Gerber Jeremi,308637,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+22,G06,1,FRI,103138,18:42,78,01:21,81,77,Streule Maximilian,312967,D,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+23,G06,1,FRI,103138,18:42,78,01:21,81,95,De la Rose Jacob,340141,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+24,G06,1,FRI,103138,18:39,81,01:24,84,9,Sörensen Marcus,340142,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+25,G06,1,FRI,103138,18:39,81,01:24,84,39,Reber Jamiro,320388,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+26,G06,1,FRI,103138,18:11,109,01:52,112,61,Gerber Jeremi,308637,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+27,G06,1,FRI,103138,18:11,109,01:52,112,95,De la Rose Jacob,340141,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+28,G06,1,FRI,103138,18:11,109,01:52,112,23,Walser Samuel,154318,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+29,G06,1,FRI,103138,18:11,109,01:52,112,93,Dorthe Jan,319506,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+30,G06,1,FRI,103138,18:02,118,02:02,122,39,Reber Jamiro,320388,F,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+31,G06,1,FRI,103138,18:02,118,02:02,122,5,Seiler Simon,155564,D,OFF,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,FRI #5 leaves as #27 joins; corrected from later user observation
+32,G06,1,FRI,103138,18:02,118,02:02,122,86,Sprunger Julien,121606,F,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,
+33,G06,1,FRI,103138,18:02,118,02:02,122,27,Rathgeb Yannick,160741,D,ON,original_fri_log_with_latest_corrections,researcher_reported_not_video_independently_checked,"FRI #27 replaces #5; at video 02:04, #27 and #77 on ice"
+34,G06,1,FRI,103138,17:39,141,02:24,144,77,Streule Maximilian,312967,D,OFF,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Latest precise update supersedes prior approximate ~17:40 / ~02:23.
+35,G06,1,FRI,103138,17:39,141,02:24,144,3,Kapla Michael,348075,D,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Latest precise update supersedes prior approximate ~17:40 / ~02:23.
+36,G06,1,FRI,103138,17:29,151,02:34,154,86,Sprunger Julien,121606,F,OFF,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Leaves at first whistle
+37,G06,1,FRI,103138,17:29,151,02:34,154,93,Dorthe Jan,319506,F,OFF,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Leaves at first whistle
+38,G06,1,FRI,103138,17:29,151,02:34,154,23,Walser Samuel,154318,F,OFF,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,Leaves at first whistle
+39,G06,1,FRI,103138,17:29,151,03:15,195,21,Borgström Henrik,348076,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,"Post-stoppage lineup observation, not proven precise faceoff"
+40,G06,1,FRI,103138,17:29,151,03:15,195,17,Biasca Attilio,317108,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,"Post-stoppage lineup observation, not proven precise faceoff"
+41,G06,1,FRI,103138,17:29,151,03:15,195,22,Bertschy Christoph,150352,F,ON,latest_fri_log_2026-11-26,researcher_reported_not_video_independently_checked,"Post-stoppage lineup observation, not proven precise faceoff"

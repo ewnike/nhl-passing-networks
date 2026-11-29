@@ -1,0 +1,8 @@
+event,game_clock,game_elapsed_sec,video_clock,video_sec,evidence,notes
+opening_faceoff,20:00,0,00:03,3,observed,Researcher aligned MP4 clock so opening puck drop displays 00:03
+first_whistle,17:29,151,02:34,154,observed,Opening live segment ends; 151 seconds elapsed game time
+post_first_stoppage_lineup,17:29,151,03:15,195,observed,All new skaters observed; 03:15 must not be assumed precise puck drop
+icing_whistle,17:13,167,03:32,212,observed,Second game stoppage
+after_icing_clock_checkpoint,17:09,171,04:01,241,observed,"Researcher calls this film restart time; broadcast clock is already four seconds past icing, so exact puck drop remains unverified"
+pilot_game_clock_cutoff,17:00,180,,,target,Nominal 04:10 MP4 only if play uninterrupted after 04:01
+subsequent_goal_review,16:54,186,,,observed_game_clock_only,Outside three-minute pilot; exact MP4 time not supplied

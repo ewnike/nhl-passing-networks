@@ -1,0 +1,25 @@
+start_game_clock,end_game_clock,start_elapsed_sec,end_elapsed_sec,game_seconds,phase,FRI_forward_jerseys,FRI_defense_jerseys,HCD_forward_jerseys,HCD_defense_jerseys,FRI_skater_count,HCD_skater_count,status,duration_basis
+20:00,19:42,0,18,18,before_first_whistle,#17 #21 #22,#3 #27,#15 #19 #93,#6 #38,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:42,19:40,18,20,2,before_first_whistle,#17 #21 #22,#3 #27,#15 #19 #93,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:40,19:38,20,22,2,before_first_whistle,#17 #21 #22,#3 #27,#15 #19 #25,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:38,19:34,22,26,4,before_first_whistle,#21 #22 #97,#3 #27,#15 #19 #25,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:34,19:32,26,28,2,before_first_whistle,#9 #22 #97,#3 #27,#18 #25 #74,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:32,19:21,28,39,11,before_first_whistle,#9 #32 #97,#3 #12,#18 #25 #74,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+19:21,18:57,39,63,24,before_first_whistle,#9 #32 #97,#7 #12,#18 #25 #74,#55 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:57,18:52,63,68,5,before_first_whistle,#9 #32 #97,#7 #12,#18 #25 #70,#55 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:52,18:46,68,74,6,before_first_whistle,#9 #32 #97,#7 #12,#18 #25 #70,#55 #57,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:46,18:43,74,77,3,before_first_whistle,#9 #32 #97,#7 #12,#44 #70 #72,#55 #57,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:43,18:42,77,78,1,before_first_whistle,#9,,#44 #70 #72,#55 #57,1,5,incomplete_transition_do_not_score,broadcast_game_clock_not_MP4_wall_time
+18:42,18:41,78,79,1,before_first_whistle,#9 #61 #95,#5 #77,#44 #70 #72,#55 #57,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:41,18:39,79,81,2,before_first_whistle,#9 #61 #95,#5 #77,#44 #70 #72,#57 #77,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:39,18:21,81,99,18,before_first_whistle,#39 #61 #95,#5 #77,#44 #70 #72,#57 #77,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:21,18:20,99,100,1,before_first_whistle,#39 #61 #95,#5 #77,#44 #72 #96,#57 #77,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:20,18:11,100,109,9,before_first_whistle,#39 #61 #95,#5 #77,#44 #72 #96,#6 #38,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:11,18:02,109,118,9,before_first_whistle,#23 #39 #93,#5 #77,#21 #36 #96,#6 #38,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+18:02,17:50,118,130,12,before_first_whistle,#23 #86 #93,#27 #77,#21 #36 #96,#6 #38,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+17:50,17:47,130,133,3,before_first_whistle,#23 #86 #93,#27 #77,#21 #36 #96,#38 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+17:47,17:39,133,141,8,before_first_whistle,#23 #86 #93,#27 #77,#21 #36 #96,#55 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+17:39,17:29,141,151,10,before_first_whistle,#23 #86 #93,#3 #27,#21 #36 #96,#55 #90,5,5,candidate_5v5_from_manual_log,broadcast_game_clock_not_MP4_wall_time
+17:29,17:13,151,167,16,after_first_stoppage_before_icing,#17 #21 #22,#3 #27,#19 #51 #93,#57 #77,5,5,candidate_5v5_awaiting_no_further_changes_confirmation,broadcast_game_clock_not_MP4_wall_time
+17:13,17:09,167,171,4,after_icing_before_clock_checkpoint,#17 #21 #22,#3 #27,#19 #51 #93,#57 #77,5,5,candidate_5v5_awaiting_no_further_changes_confirmation,broadcast_game_clock_not_MP4_wall_time
+17:09,17:00,171,180,9,after_icing_clock_observation,#17 #21 #22,#3 #27,#19 #51 #93,#57 #77,5,5,candidate_5v5_awaiting_no_further_changes_confirmation;_pilot_cutoff_video_estimated,broadcast_game_clock_not_MP4_wall_time
