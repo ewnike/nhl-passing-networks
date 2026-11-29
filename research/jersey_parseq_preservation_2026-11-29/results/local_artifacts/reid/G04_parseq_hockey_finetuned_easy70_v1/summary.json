@@ -1,0 +1,33 @@
+{
+  "experiment": "G04_hockey_parseq_easy70_v1_7",
+  "timestamp_utc": "2026-11-28T03:37:01.319132+00:00",
+  "training_performed": false,
+  "model": "Koshkina/Elder hockey-fine-tuned PARSeq checkpoint",
+  "model_source": "https://github.com/mkoshkina/jersey-number-pipeline",
+  "source_checkpoint_file": "~/Downloads/NHL-Jersey-PARSeq-v1/models/hockey_parseq_finetuned_research_v1.ckpt",
+  "checkpoint_sha256": "5a31899866c092ff26b245898d1fb16ecaabcd091afaadeb6a9c056ca6c846e3",
+  "research_parseq_code_file": "~/Downloads/NHL-Jersey-PARSeq-v1/src/jersey-number-pipeline/str/parseq/strhub/models/parseq/system.py",
+  "G04_selected_export": "~/Documents/github/nhl-passing-networks/local_artifacts/reid/jersey_number_fiftyone_picker_v1/exports/G04_jersey_number_readable_20261128T002110Z.csv",
+  "export_sha256": "cc2297d957973a450247e7d494f2ac223030f734e7708d6a7730318c5201806f",
+  "baseline_output": "~/Documents/github/nhl-passing-networks/local_artifacts/reid/G04_parseq_control_numbers_22_32_23_17_7_61_v1",
+  "source_game": "G04",
+  "held_out": "G06 and G07 not opened",
+  "number_regions": [
+    "upper_back",
+    "center_torso",
+    "broad_torso"
+  ],
+  "counts": {
+    "total": 70,
+    "correct_best": 37,
+    "correct_any_roi": 43,
+    "no_valid_number": 1
+  },
+  "general_baseline_correct_best": 23,
+  "paired_counts": {
+    "same": 50,
+    "improved": 17,
+    "regressed": 3
+  },
+  "notes": "No automatic jersey-number localization, same broad ROI proposals as general PARSeq. Only G04 checked player crops. No labels sent to model. Positive-control cohort chosen after human review."
+}

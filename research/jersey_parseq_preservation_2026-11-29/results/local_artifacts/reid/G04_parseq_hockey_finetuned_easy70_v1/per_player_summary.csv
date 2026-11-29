@@ -1,0 +1,8 @@
+team_id,sihf_player_id,jersey_number,samples,hockey_correct_best,general_correct_best,hockey_correct_any_roi,hockey_no_valid_number
+101151,347294,22,10,9,8,10,0
+103138,154133,7,10,4,1,6,0
+103138,317108,17,10,1,0,2,0
+103138,150352,22,10,6,5,6,1
+103138,154318,23,10,5,3,5,0
+103138,340149,32,10,10,5,10,0
+103138,308637,61,10,2,1,4,0

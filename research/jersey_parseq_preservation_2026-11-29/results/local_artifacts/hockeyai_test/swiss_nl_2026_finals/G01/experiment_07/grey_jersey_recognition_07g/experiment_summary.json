@@ -1,0 +1,17 @@
+{
+  "experiment": "07G",
+  "phase": "grey_jersey_enhancement_pilot",
+  "selected_crops": 24,
+  "players": 9,
+  "methods": [
+    "original",
+    "clahe",
+    "clahe_sharpen",
+    "clahe_denoise"
+  ],
+  "comparison_sheet": "local_artifacts/hockeyai_test/swiss_nl_2026_finals/G01/experiment_07/grey_jersey_recognition_07g/grey_jersey_comparison.jpg",
+  "comparison_sheet_sha256": "947cada1236981c8d269d92844f7587493439a27e26a85f9c612072a560df439",
+  "manifest": "local_artifacts/hockeyai_test/swiss_nl_2026_finals/G01/experiment_07/grey_jersey_recognition_07g/enhancement_manifest.csv",
+  "manifest_sha256": "62614ed0477d777882cdb244d6282f4cf6373ee90f1ad9f595d9022d37c4a754",
+  "original_artifacts_modified": false
+}

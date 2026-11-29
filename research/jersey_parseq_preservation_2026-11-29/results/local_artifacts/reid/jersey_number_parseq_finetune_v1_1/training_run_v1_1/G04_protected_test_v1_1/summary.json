@@ -1,0 +1,28 @@
+{
+  "G04_source_sha256": "cc2297d957973a450247e7d494f2ac223030f734e7708d6a7730318c5201806f",
+  "benchmarks": {
+    "easy": {
+      "after": 37,
+      "before": 37,
+      "n": 70,
+      "paired_changes": {
+        "improved": 1,
+        "regressed": 1,
+        "same": 68
+      }
+    },
+    "hard": {
+      "after": 20,
+      "before": 20,
+      "n": 50,
+      "paired_changes": {
+        "improved": 1,
+        "regressed": 1,
+        "same": 48
+      }
+    }
+  },
+  "not_used_for_training": true,
+  "status": "EVALUATION_COMPLETE",
+  "training_checkpoint_sha256": "ad2a2b7332259a3ca6afa0fc67342a7f569d7511d91ef26da2ffe50ff9c7ef97"
+}

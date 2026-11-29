@@ -1,0 +1,47 @@
+{
+  "G04_test_status": "NOT_RUN",
+  "G06_G07": "UNTOUCHED",
+  "best_epoch": 3,
+  "checkpoint_file": "~/Documents/github/nhl-passing-networks/local_artifacts/reid/jersey_number_parseq_finetune_v1_1/training_run_v1_1/swiss_number_parseq_best_v1_1.pt",
+  "epoch_metrics": [
+    {
+      "elapsed_seconds": 3.0,
+      "epoch": 1,
+      "train_loss": 0.030208,
+      "val_accuracy": 1.0,
+      "val_correct": 84,
+      "val_total": 84
+    },
+    {
+      "elapsed_seconds": 5.3,
+      "epoch": 2,
+      "train_loss": 0.033705,
+      "val_accuracy": 1.0,
+      "val_correct": 84,
+      "val_total": 84
+    },
+    {
+      "elapsed_seconds": 7.6,
+      "epoch": 3,
+      "train_loss": 0.013946,
+      "val_accuracy": 1.0,
+      "val_correct": 84,
+      "val_total": 84
+    }
+  ],
+  "model_sha256": "ad2a2b7332259a3ca6afa0fc67342a7f569d7511d91ef26da2ffe50ff9c7ef97",
+  "source_model": "hockey_finetuned_research",
+  "status": "TRAINING_COMPLETE",
+  "train_games": [
+    "G01",
+    "G02",
+    "G03"
+  ],
+  "validation_before": {
+    "exact_accuracy": 1.0,
+    "exact_correct": 84,
+    "n": 84,
+    "valid_digit_string": 84
+  },
+  "validation_game": "G05"
+}

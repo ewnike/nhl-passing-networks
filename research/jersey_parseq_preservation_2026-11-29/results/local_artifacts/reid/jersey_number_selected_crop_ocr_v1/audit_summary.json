@@ -1,0 +1,42 @@
+{
+  "experiment": "jersey_number_selected_crop_ocr_v1",
+  "timestamp_utc": "2026-11-27T23:29:16.273748+00:00",
+  "source_export": "~/Documents/github/nhl-passing-networks/local_artifacts/reid/jersey_number_fiftyone_picker_v1/exports/G04_jersey_number_readable_20261127T232637Z.csv",
+  "source_export_sha256": "1e9e8226f3b482f092a898e1566547beb32ce3d467b8d7e220bff7bd16c248c0",
+  "sample_count": 50,
+  "player_count": 5,
+  "game": "G04",
+  "g06_g07_pixels_opened": false,
+  "method": "OCR from existing selected player-crop pixels; Tesseract v1.0 ROI logic reused without roster-number input",
+  "counts": {
+    "NO_OCR_NUMBER": 40,
+    "OCR_WRONG": 9,
+    "BEST_CORRECT": 1
+  },
+  "correct_as_best": 1,
+  "correct_anywhere": 1,
+  "by_team_number": {
+    "101151 #93": {
+      "NO_OCR_NUMBER": 7,
+      "OCR_WRONG": 3
+    },
+    "103138 #86": {
+      "NO_OCR_NUMBER": 9,
+      "OCR_WRONG": 1
+    },
+    "103138 #93": {
+      "NO_OCR_NUMBER": 8,
+      "BEST_CORRECT": 1,
+      "OCR_WRONG": 1
+    },
+    "103138 #95": {
+      "NO_OCR_NUMBER": 8,
+      "OCR_WRONG": 2
+    },
+    "103138 #97": {
+      "NO_OCR_NUMBER": 8,
+      "OCR_WRONG": 2
+    }
+  },
+  "warning": "Checkmark means a human saw a readable number; OCR candidates are not independently validated digit-region annotations. Do not train on all OCR crops without checking their locations. No weights trained."
+}

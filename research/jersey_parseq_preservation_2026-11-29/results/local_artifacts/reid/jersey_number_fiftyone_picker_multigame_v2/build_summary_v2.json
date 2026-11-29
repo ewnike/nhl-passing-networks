@@ -1,0 +1,19 @@
+{
+  "version": "jersey_number_fiftyone_picker_multigame_v2",
+  "dataset": "swiss_nl_jersey_number_readability_g01_g02_g03_g05_v2",
+  "source_games": [
+    "G01",
+    "G02",
+    "G03",
+    "G05"
+  ],
+  "images": 4356,
+  "groups": 45,
+  "source_modes": {
+    "verified_crop_file": 4356
+  },
+  "source_manifest_sha256": "c4760bcd303208cfa8f254fc629c14c0208db2f8be597393110a902b48ee24d8",
+  "selection_tag": "jersey_number_clearly_visible_v1",
+  "max_per_unique_player_across_games": 10,
+  "holdout_policy": "G06/G07 pixels excluded; original V2/Re-ID and G04 dataset unchanged"
+}

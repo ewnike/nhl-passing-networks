@@ -1,0 +1,18 @@
+{
+  "experiment": "jersey_number_roi_bootstrap_v1_1",
+  "created_utc": "2026-11-28T05:45:47.023769+00:00",
+  "G04_fixed_export_sha256": "cc2297d957973a450247e7d494f2ac223030f734e7708d6a7730318c5201806f",
+  "multigame_export_sha256": "adfd2708c2db859b221d2c04eb19fc39e15c9565bdbec8ab44db0d69c99f399f",
+  "train_candidates_total": 400,
+  "G04_development_only": 253,
+  "hockey_checkpoint_source_sha256": "5a31899866c092ff26b245898d1fb16ecaabcd091afaadeb6a9c056ca6c846e3",
+  "strict_hockey_model_loader": "~/Downloads/G04_hockey_parseq_easy70_device_fix_v1_7/hockey_parseq_easy70_v1_7.py",
+  "protected_G04_easy": 70,
+  "protected_G04_hard": 50,
+  "train_images_probed": 400,
+  "region_proposals_per_image": 7,
+  "provisional_number_regions": 307,
+  "trainer_ready": false,
+  "warning": "No model training was performed. Number ROIs are teacher-derived provisional crops. Visual audit and separate train/validation protocol still required.",
+  "G06_G07": "Never opened"
+}

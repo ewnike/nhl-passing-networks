@@ -1,0 +1,31 @@
+{
+  "experiment": "G04_parseq_checked_crops_baseline_v1_1",
+  "tested_jersey_numbers": [
+    "22",
+    "32",
+    "23",
+    "17",
+    "7",
+    "61"
+  ],
+  "source_export_crops": 373,
+  "timestamp_utc": "2026-11-28T00:33:17.801488+00:00",
+  "source_export": "~/Documents/github/nhl-passing-networks/local_artifacts/reid/jersey_number_fiftyone_picker_v1/exports/G04_jersey_number_readable_20261128T002110Z.csv",
+  "source_sha256": "cc2297d957973a450247e7d494f2ac223030f734e7708d6a7730318c5201806f",
+  "model": "PARSeq official general pretrained, no hockey fine-tuning",
+  "source_game": "G04",
+  "training_performed": false,
+  "held_out": "G06 and G07 not opened",
+  "number_regions": [
+    "upper_back",
+    "center_torso",
+    "broad_torso"
+  ],
+  "note": "Selected 50 hard-case images overlap with this 373-image set; do not split at random frame level for future training. Number detection remains unresolved.",
+  "counts": {
+    "total": 70,
+    "correct_best": 23,
+    "correct_any_roi": 23,
+    "no_valid_number": 26
+  }
+}

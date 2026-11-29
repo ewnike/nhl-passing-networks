@@ -1,0 +1,22 @@
+{
+  "experiment": "jersey_parseq_pilot_v1",
+  "training_performed": false,
+  "model": "official baudm/parseq pretrained PARSeq (general scene text, NOT hockey fine-tuned)",
+  "parseq_commit": "1902db043c029a7e03a3818c616c06600af574be",
+  "crop_archive_sha256": "a303dce0201d00a0f665b7037923f00aeb726bee8662f7d353e049f6da89cdd8",
+  "selected_crops": 10,
+  "variants": [
+    "upper_back",
+    "center_torso",
+    "broad_torso"
+  ],
+  "device": "cpu",
+  "counts": {
+    "total": 10,
+    "correct_best": 2,
+    "correct_any_roi": 3,
+    "no_valid_number": 1
+  },
+  "heldout": "G06 and G07 not accessed",
+  "caveat": "Deliberately challenging G04 selections; no validated number localization. Do not use predictions as training labels."
+}

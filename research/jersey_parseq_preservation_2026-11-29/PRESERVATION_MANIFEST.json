@@ -1,0 +1,223 @@
+{
+  "files": [
+    {
+      "path": "results/local_artifacts/hockeyai_test/swiss_nl_2026_finals/G01/experiment_07/grey_jersey_recognition_07g/experiment_summary.json",
+      "bytes": 714,
+      "sha256": "6609deba7d0466fbe2578692cac905e3b6d18427205b155d6a00c71ba30149c3"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_control_numbers_22_32_23_17_7_61_v1/per_player_summary.csv",
+      "bytes": 279,
+      "sha256": "54a9b0224e8f005b27802e755272ad25c73e9f3975206ee45da8403f98402d3b"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_control_numbers_22_32_23_17_7_61_v1/per_roi_predictions.csv",
+      "bytes": 19086,
+      "sha256": "ce88ef66919a380163ff9907b0281a040648410dd94ba0fa1121455d81837d74"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_control_numbers_22_32_23_17_7_61_v1/summary.json",
+      "bytes": 1028,
+      "sha256": "48d67fac8e5432dd80ac0474b879922ebab32efb5e56b9f042aa1b32e94dd1b6",
+      "original_sha256": "71016846ee491525e5c36bbe01c725f91424b92280a50a54698ecc64debafc67",
+      "original_bytes": 1046,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_hockey_finetuned_easy70_v1/per_player_summary.csv",
+      "bytes": 338,
+      "sha256": "35a3f9a5d0d824c68ff77cceb4e5dadbceb893fe7a0d2f694c7aeaa7bd928056"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_hockey_finetuned_easy70_v1/per_roi_predictions.csv",
+      "bytes": 19275,
+      "sha256": "b442641b1286d9ded0f3b8bfe7e952b7e1a385196b99c157de0efd822585edb5"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_hockey_finetuned_easy70_v1/summary.json",
+      "bytes": 1597,
+      "sha256": "bd84812e478b081809bb570e1862f5e2c4c7030b99791f1b14a33b3435cf7d95",
+      "original_sha256": "69370c22914e75985b30ef1c124b95cb17a7f7c6a66cc46efb96f48208379f32",
+      "original_bytes": 1669,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_jersey50_all50_v1/roi_predictions.csv",
+      "bytes": 17953,
+      "sha256": "07052297165a9e6c6f7977cde3c14a3ce7b6d6cfbc3ee3ebca3653865b26c882"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_jersey50_all50_v1/summary.json",
+      "bytes": 737,
+      "sha256": "5adf5374ba90df4b278c11e7d15bc97c5b68e43edbbd791f2f21bb050916cf7b"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_jersey50_pilot_v1/roi_predictions.csv",
+      "bytes": 3696,
+      "sha256": "ba1f7e9a4930ca8b6c450226c35262f11284ce8aeef97afba70f6947e399b02c"
+    },
+    {
+      "path": "results/local_artifacts/reid/G04_parseq_jersey50_pilot_v1/summary.json",
+      "bytes": 734,
+      "sha256": "f36ca3a1912c4beb51303b48a19a105db98dcc918114d9d72d423027365598df"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_fiftyone_picker_multigame_v2/build_summary_v2.json",
+      "bytes": 577,
+      "sha256": "00a48c5b6798d602b7477b494fd6d26943d5967dd068c06c171ebfb6d8d29590"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_fiftyone_picker_v1/G04_build_summary_v1.json",
+      "bytes": 477,
+      "sha256": "b2991cfcf1b790ec6295aec9f075c83b10da00993273a4d42a64f754f1f77895"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_ocr_audit_v1/audit_summary.json",
+      "bytes": 1230,
+      "sha256": "57a5cac9221af159148d70ba0ca175b6efcc5b9439df2e0071f07aab5a84666a"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_parseq_finetune_v1_1/training_run_v1_1/G04_protected_test_v1_1/paired_predictions.csv",
+      "bytes": 5949,
+      "sha256": "a9ed283ecf2bcb18748e12d62c3cc86391e7f28521ddd88f0ff613c006fd0047"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_parseq_finetune_v1_1/training_run_v1_1/G04_protected_test_v1_1/summary.json",
+      "bytes": 634,
+      "sha256": "29ea42270a614d64c2ffbf2fe92de0bcee0eae4f4a29cddad022ef4f5bfd56b8"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_parseq_finetune_v1_1/training_run_v1_1/epoch_metrics.csv",
+      "bytes": 147,
+      "sha256": "8aed82c585d0e5aa0f7c574c923a03fe996e3e5ab83e8c2458d1984e64d294bf"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_parseq_finetune_v1_1/training_run_v1_1/results.json",
+      "bytes": 1145,
+      "sha256": "f7c197602eeddd9af707a37da2882b67872fc5585aa58b6fe291f3bdbe20e886",
+      "original_sha256": "c91067da144f304c3af40a1d8fe842d03b0317d4cce9c61cc8fbc873eb9043ad",
+      "original_bytes": 1163,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_roi_bootstrap_v1_1_limit32/all_roi_predictions.csv",
+      "bytes": 19911,
+      "sha256": "618f7116c4570f49b4b308759eec38d160ff4a0e83823005325fb5430e8126f7"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_roi_bootstrap_v1_1_limit32/run_summary.json",
+      "bytes": 967,
+      "sha256": "2b37d8b669897f95ed9ec43b550631db073d6322a3cc3bab146061e152daeb46",
+      "original_sha256": "cac5d36ce3651fa26c38d76ed6a16982c187aaac55ba3675a1a08ee5bce37de5",
+      "original_bytes": 985,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_roi_bootstrap_v1_1_limit400/all_roi_predictions.csv",
+      "bytes": 247456,
+      "sha256": "8a79f6248d2d35f7dc537cddc3be6bc5f081584b08d3a9c2b7dc077832fdc8b7"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_roi_bootstrap_v1_1_limit400/run_summary.json",
+      "bytes": 969,
+      "sha256": "b68ca6ee1c8ea160f4cff63a01464a5804b0a569179975080872758ab204be3e",
+      "original_sha256": "dd2894bcfc5771906810b677d9e7a4c44abf63c2173083995ea18e2d8f618c09",
+      "original_bytes": 987,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_roi_fiftyone_review_v1/exports/20261128T061752Z/review_summary.json",
+      "bytes": 902,
+      "sha256": "4782aae12884df2d38b23310ce8d58f29e9bb5689ebf2a1cb3cacea868778363"
+    },
+    {
+      "path": "results/local_artifacts/reid/jersey_number_selected_crop_ocr_v1/audit_summary.json",
+      "bytes": 1370,
+      "sha256": "a424e5c7017b51780e95259fd8955c8f56738eb1a1c28b250bf04be649c24dd1",
+      "original_sha256": "478898806cacab95ef637fa04ba7eaf730a8de48b03e9ae22019f5c8d7af9bd1",
+      "original_bytes": 1388,
+      "redaction": "Local home-directory prefix only"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_compat_v1_1.zip",
+      "bytes": 8145,
+      "sha256": "e6f37263f3e7682ef9178e3ca00030f21b7702e86a8335648e2574a6613db9df"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_compat_v1_2.zip",
+      "bytes": 8734,
+      "sha256": "51a8e821ece535d56a912fff0920484b5f984fb95b9fc7f9b4cc30777036abbd"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_compat_v1_3.zip",
+      "bytes": 8469,
+      "sha256": "f2ac2aa073b379a75b1d54055bb65aafd8f3f1a37b0568b22ac83549b025b074"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_compat_v1_4.zip",
+      "bytes": 9470,
+      "sha256": "9c9304672cd5507dc448f2711c721567990bf62117bab71af67bf4ec1921497a"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_compat_v1_5.zip",
+      "bytes": 9813,
+      "sha256": "8f2e0a99297dd1d633d63292fba37487ef89e94edcb31b7975f0e367d1b8ed75"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_device_fix_v1_7.zip",
+      "bytes": 11520,
+      "sha256": "9e69c52fa648cd1b2fc6a71b4342943e57383a2cadfa20ce6b80e978adf5ac40"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_v1.zip",
+      "bytes": 9678,
+      "sha256": "6c7c2a54b23fddc35f0936f7d4c76118ed3d8f9f47406737065fce70c53984a2"
+    },
+    {
+      "path": "script_archives/G04_hockey_parseq_easy70_weights_only_v1_6.zip",
+      "bytes": 12155,
+      "sha256": "4ef1ef5db2769db4c9b9547727983b4a680c197db3ad7dc5b77bbcba22cd4e97"
+    },
+    {
+      "path": "model_documentation/src/jersey-number-pipeline/README.md",
+      "bytes": 6309,
+      "sha256": "b11c9ab5e5f858fec38ca8efe71b4696f491a0a8fdad2bc234f4d1e7def15f1d"
+    },
+    {
+      "path": "model_documentation/src/jersey-number-pipeline/license.txt",
+      "bytes": 17834,
+      "sha256": "af0b20a664f5e5fbfd7758c935a50fac52bd0a477f178960bbf25945094d22ab"
+    },
+    {
+      "path": "model_documentation/src/jersey-number-pipeline/str/parseq/README.md",
+      "bytes": 14773,
+      "sha256": "363cc949bdf6edb8e6aa713f309600036ca7117194804e57528e0485d32ecc35"
+    },
+    {
+      "path": "model_documentation/src/jersey-number-pipeline/str/parseq/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "model_documentation/models/hockey_parseq_inference_only_v1_6.manifest.json",
+      "bytes": 771,
+      "sha256": "4b04a28043e112a995496f97daea69ea5936445f7929d2b479a8000b44f27027"
+    }
+  ],
+  "model_checkpoints_not_copied": [
+    {
+      "filename": "hockey_parseq_finetuned_research_v1.ckpt",
+      "bytes": 381630245,
+      "sha256": "5a31899866c092ff26b245898d1fb16ecaabcd091afaadeb6a9c056ca6c846e3",
+      "original_location": "Downloads/NHL-Jersey-PARSeq-v1/models/"
+    },
+    {
+      "filename": "hockey_parseq_inference_only_v1_6.ckpt",
+      "bytes": 381470576,
+      "sha256": "dcdf2c4286b53e549dc79d5eea256f9676fde77c7594c9829984141f5c32d852",
+      "original_location": "Downloads/NHL-Jersey-PARSeq-v1/models/"
+    }
+  ],
+  "pre_redaction_manifest_sha256": "ee9b2339f510981baf8fa985a72e8ffbd59d6b435cfa9dd5905fc83af433b16e",
+  "publication_note": "Six archived JSON reports have local home-directory prefixes replaced with ~/. Their original SHA256 values are recorded per file. Original reports remain in local_artifacts."
+}

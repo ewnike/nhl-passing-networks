@@ -1,0 +1,11 @@
+{
+  "format": "g04_hockey_parseq_inference_only_v1_6",
+  "original_checkpoint_sha256": "5a31899866c092ff26b245898d1fb16ecaabcd091afaadeb6a9c056ca6c846e3",
+  "original_data_pickle_sha256": "d573bb69df71afd6331fe7827ee8bae4eb3aa4137930f223d87482d5c462180b",
+  "state_dict_pickle_prefix_sha256": "fefe8bee136a8277353e261833c62dbd25575a4346c222f7999a2d915d8588a3",
+  "converted_data_pickle_sha256": "7566f6f460e5dc1e27125e73fb45cd990eed95abda54303d120348b6699b678b",
+  "converted_checkpoint_sha256": "dcdf2c4286b53e549dc79d5eea256f9676fde77c7594c9829984141f5c32d852",
+  "tensor_storage_members_copied_unmodified": true,
+  "excluded_fields": "optimizer_states, lr_schedulers, callbacks, training loops",
+  "source_model_code": "mkoshkina/jersey-number-pipeline 2024 PARSeq"
+}

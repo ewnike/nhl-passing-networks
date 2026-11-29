@@ -1,0 +1,34 @@
+{
+  "experiment": "jersey_number_ocr_audit_v1",
+  "run_utc": "2026-11-27T22:32:26.416720+00:00",
+  "manifest_sha256": "c4760bcd303208cfa8f254fc629c14c0208db2f8be597393110a902b48ee24d8",
+  "source_split_train_games": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05"
+  ],
+  "heldout_evaluation_games": [
+    "G06"
+  ],
+  "G07_images_opened": false,
+  "tesseract": "tesseract 5.5.5",
+  "min_confidence": 82.0,
+  "n_train_audited": 240,
+  "n_g06_audited": 60,
+  "counts": {
+    "G06_heldout.best_matches_expected": 1,
+    "G06_heldout.conflicting_numbers": 52,
+    "G06_heldout.expected_number_proposed": 1,
+    "G06_heldout.processed": 60,
+    "G06_heldout.some_digit_proposed": 56,
+    "train.best_matches_expected": 5,
+    "train.conflicting_numbers": 208,
+    "train.expected_number_proposed": 20,
+    "train.processed": 240,
+    "train.some_digit_proposed": 233,
+    "train.strong_expected_number_proposed": 2
+  },
+  "warning": "Readability is not established from OCR failure. Matches are weakly supervised and not ground truth. This run does NOT train a number-recognition model or score end-to-end identity tracking. Human audit required before training on proposed regions. G06 is excluded from any future training."
+}
