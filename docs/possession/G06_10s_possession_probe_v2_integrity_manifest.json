@@ -1,0 +1,7 @@
+{
+  "source_notebook_zip_member": "Hockey_G03_RBF_SVM_Single_Notebook (3).ipynb",
+  "original_cell_index": 8,
+  "original_tracker_sha256": "e085280d60d8e9679965ccf7d75dcf948d18c5e8091269e97a79aec03624c53c",
+  "script_sha256": "6f43c3e30f71bc8db01a04c32fd81ff81820896c66a33fbadff3cf1131f6ad5d",
+  "fix": "replaced accidental indented triple-quoted tracker string with exact original; added early verify, versioned output"
+}

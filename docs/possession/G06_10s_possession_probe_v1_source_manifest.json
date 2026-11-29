@@ -1,0 +1,19 @@
+{
+  "original_zip_sha256": "20a2456db66b7becd2b256dbe9a6d5afd458ffa20d4d39b9cd9345fa0a6fa3c1",
+  "original_notebook_file": "Hockey_G03_RBF_SVM_Single_Notebook (3).ipynb",
+  "source_cells_sha256": {
+    "6": "489bcf98e8ba5c5f58c136f7a631c79494301d8d409e3bae6630976483d82b74",
+    "8": "e930305c782c5636dcc79245104b2b1f907e1cfb6bf81a5e736277f2842f1846",
+    "10": "48407a1413698d73f79b260216cdd9e71c955b7925a4433567434d0367c78612",
+    "12": "076e57fa63b76dd8aa631007a12fc13b38846d3ce8b60f73e562b2565066279d"
+  },
+  "probe_source_sha256": "f4c907beedebbec7e554bda518f6ca11b2ea886fc62e387c547ff99c527feeb2",
+  "preset": {
+    "game": "G06",
+    "period": 1,
+    "start_mp4_s": 3,
+    "end_mp4_s": 13,
+    "sample_interval_s": 0.2
+  },
+  "original_model_source_zip_required_on_user_mac": "/home/oai/Downloads/RBF_SVM_Notebook_And_Files.zip"
+}
