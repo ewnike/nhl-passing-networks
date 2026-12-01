@@ -1,0 +1,10 @@
+{
+  "game": "G06",
+  "period": 1,
+  "video_time_seconds_nominal": 122.0,
+  "game_clock": "18:02",
+  "HCD": ["6", "21", "36", "38", "96"],
+  "FRI": ["23", "27", "77", "86", "93"],
+  "status": "human-recorded lineup at window start; visual box associations NOT confirmed",
+  "alignment": "Video-film alignment remains unverified; do not treat nominal timestamps as exact ground truth"
+}

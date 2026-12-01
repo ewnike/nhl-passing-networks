@@ -1,0 +1,9 @@
+{
+  "game": "G06", "period": 1,
+  "team": "HCD", "game_clock": "17:29", "video_time": "03:15",
+  "original_observation": {"jersey": "51", "action": "On"},
+  "proposed_correction": {"jersey": "21", "player": "Julian Parree", "status": "POSSIBLE_TYPO_NOT_VERIFIED"},
+  "reason": "HCD #51 absent from G06 roster; HCD #21 exists and was recorded off at 02:34",
+  "action": "Verify the player at 03:15 against original video before altering any source record",
+  "excluded_from_blind_test": true
+}
