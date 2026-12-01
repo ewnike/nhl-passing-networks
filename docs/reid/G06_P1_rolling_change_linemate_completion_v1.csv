@@ -1,0 +1,61 @@
+elapsed_s,game_clock,team,unit,previous_jerseys_ORACLE,previous_mixed,previous_nominal_rank,true_incoming_jersey_EVALUATION_ONLY,method,tie_adjusted_mean_rank,tie_adjusted_recall_at_3_credit,tie_adjusted_recall_at_5_credit,eligible_not_current_count,ranked_candidates_BEFORE_observing_incoming,true_player_kept_in_candidate_pool,exact_change_time_ORACLE,visual_presence_used,future_lineup_used_in_ranking
+99,18:21,HCD,F,44 70 72,False,3,96,roster_uniform,5.0000,0.3333,0.5556,9,15:1.000;18:1.000;19:1.000;21:1.000;25:1.000;36:1.000;74:1.000;93:1.000;96:1.000,True,True,False,False
+99,18:21,HCD,F,44 70 72,False,3,96,nominal_cyclic_benchmark,2.0000,1.0000,1.0000,9,21:2.000;36:2.000;96:2.000;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+99,18:21,HCD,F,44 70 72,False,3,96,history_only,6.5000,0.0000,0.3333,9,18:3.250;25:3.250;74:3.250;15:1.000;19:1.000;21:1.000;36:1.000;93:1.000;96:1.000,True,True,False,False
+99,18:21,HCD,F,44 70 72,False,3,96,linemate_completion_only,5.0000,0.3333,0.5556,9,15:1.000;18:1.000;19:1.000;21:1.000;25:1.000;36:1.000;74:1.000;93:1.000;96:1.000,True,True,False,False
+99,18:21,HCD,F,44 70 72,False,3,96,completion_plus_cyclic_when_pure,2.0000,1.0000,1.0000,9,21:2.000;36:2.000;96:2.000;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,6,roster_uniform,2.5000,0.7500,1.0000,4,6:1.000;38:1.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,38,roster_uniform,2.5000,0.7500,1.0000,4,6:1.000;38:1.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,6,nominal_cyclic_benchmark,1.5000,1.0000,1.0000,4,6:2.000;38:2.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,38,nominal_cyclic_benchmark,1.5000,1.0000,1.0000,4,6:2.000;38:2.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,6,history_only,3.5000,0.5000,1.0000,4,55:2.500;90:2.500;6:1.000;38:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,38,history_only,3.5000,0.5000,1.0000,4,55:2.500;90:2.500;6:1.000;38:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,6,linemate_completion_only,2.5000,0.7500,1.0000,4,6:1.000;38:1.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,38,linemate_completion_only,2.5000,0.7500,1.0000,4,6:1.000;38:1.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,6,completion_plus_cyclic_when_pure,1.5000,1.0000,1.0000,4,6:2.000;38:2.000;55:1.000;90:1.000,True,True,False,False
+100,18:20,HCD,D,57 77,False,3,38,completion_plus_cyclic_when_pure,1.5000,1.0000,1.0000,4,6:2.000;38:2.000;55:1.000;90:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,21,roster_uniform,5.0000,0.3333,0.5556,9,15:1.000;18:1.000;19:1.000;21:1.000;25:1.000;36:1.000;70:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,36,roster_uniform,5.0000,0.3333,0.5556,9,15:1.000;18:1.000;19:1.000;21:1.000;25:1.000;36:1.000;70:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,21,nominal_cyclic_benchmark,1.5000,1.0000,1.0000,9,21:2.000;36:2.000;15:1.000;18:1.000;19:1.000;25:1.000;70:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,36,nominal_cyclic_benchmark,1.5000,1.0000,1.0000,9,21:2.000;36:2.000;15:1.000;18:1.000;19:1.000;25:1.000;70:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,21,history_only,7.0000,0.0000,0.2000,9,18:3.250;25:3.250;70:3.250;74:3.250;15:1.000;19:1.000;21:1.000;36:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,36,history_only,7.0000,0.0000,0.2000,9,18:3.250;25:3.250;70:3.250;74:3.250;15:1.000;19:1.000;21:1.000;36:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,21,linemate_completion_only,2.5000,1.0000,1.0000,9,70:4.000;21:1.750;36:1.750;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,36,linemate_completion_only,2.5000,1.0000,1.0000,9,70:4.000;21:1.750;36:1.750;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,21,completion_plus_cyclic_when_pure,2.5000,1.0000,1.0000,9,70:4.000;21:1.750;36:1.750;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,HCD,F,44 72 96,True,3,36,completion_plus_cyclic_when_pure,2.5000,1.0000,1.0000,9,70:4.000;21:1.750;36:1.750;15:1.000;18:1.000;19:1.000;25:1.000;74:1.000;93:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,23,roster_uniform,5.0000,0.3333,0.5556,9,9:1.000;17:1.000;21:1.000;22:1.000;23:1.000;32:1.000;86:1.000;93:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,93,roster_uniform,5.0000,0.3333,0.5556,9,9:1.000;17:1.000;21:1.000;22:1.000;23:1.000;32:1.000;86:1.000;93:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,23,nominal_cyclic_benchmark,2.0000,1.0000,1.0000,9,23:2.000;86:2.000;93:2.000;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,93,nominal_cyclic_benchmark,2.0000,1.0000,1.0000,9,23:2.000;86:2.000;93:2.000;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,23,history_only,6.5000,0.0000,0.3333,9,9:3.250;32:3.250;97:3.250;17:1.000;21:1.000;22:1.000;23:1.000;86:1.000;93:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,93,history_only,6.5000,0.0000,0.3333,9,9:3.250;32:3.250;97:3.250;17:1.000;21:1.000;22:1.000;23:1.000;86:1.000;93:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,23,linemate_completion_only,5.0000,0.3333,0.5556,9,9:1.000;17:1.000;21:1.000;22:1.000;23:1.000;32:1.000;86:1.000;93:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,93,linemate_completion_only,5.0000,0.3333,0.5556,9,9:1.000;17:1.000;21:1.000;22:1.000;23:1.000;32:1.000;86:1.000;93:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,23,completion_plus_cyclic_when_pure,2.0000,1.0000,1.0000,9,23:2.000;86:2.000;93:2.000;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+109,18:11,FRI,F,39 61 95,False,3,93,completion_plus_cyclic_when_pure,2.0000,1.0000,1.0000,9,23:2.000;86:2.000;93:2.000;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+118,18:02,FRI,F,23 39 93,True,4,86,roster_uniform,5.0000,0.3333,0.5556,9,9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;61:1.000;86:1.000;95:1.000;97:1.000,True,True,False,False
+118,18:02,FRI,F,23 39 93,True,4,86,nominal_cyclic_benchmark,6.5000,0.0000,0.3333,9,17:2.000;21:2.000;22:2.000;9:1.000;32:1.000;61:1.000;86:1.000;95:1.000;97:1.000,True,True,False,False
+118,18:02,FRI,F,23 39 93,True,4,86,history_only,7.5000,0.0000,0.0000,9,9:3.250;32:3.250;97:3.250;61:1.750;95:1.750;17:1.000;21:1.000;22:1.000;86:1.000,True,True,False,False
+118,18:02,FRI,F,23 39 93,True,4,86,linemate_completion_only,1.0000,1.0000,1.0000,9,86:4.000;61:1.750;95:1.750;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+118,18:02,FRI,F,23 39 93,True,4,86,completion_plus_cyclic_when_pure,1.0000,1.0000,1.0000,9,86:4.000;61:1.750;95:1.750;9:1.000;17:1.000;21:1.000;22:1.000;32:1.000;97:1.000,True,True,False,False
+118,18:02,FRI,D,5 77,False,2,27,roster_uniform,2.5000,0.7500,1.0000,4,3:1.000;7:1.000;12:1.000;27:1.000,True,True,False,False
+118,18:02,FRI,D,5 77,False,2,27,nominal_cyclic_benchmark,3.5000,0.5000,1.0000,4,7:2.000;12:2.000;3:1.000;27:1.000,True,True,False,False
+118,18:02,FRI,D,5 77,False,2,27,history_only,3.5000,0.5000,1.0000,4,7:2.500;12:2.500;3:1.000;27:1.000,True,True,False,False
+118,18:02,FRI,D,5 77,False,2,27,linemate_completion_only,2.5000,0.7500,1.0000,4,3:1.000;7:1.000;12:1.000;27:1.000,True,True,False,False
+118,18:02,FRI,D,5 77,False,2,27,completion_plus_cyclic_when_pure,3.5000,0.5000,1.0000,4,7:2.000;12:2.000;3:1.000;27:1.000,True,True,False,False
+130,17:50,HCD,D,6 38,False,1,90,roster_uniform,2.5000,0.7500,1.0000,4,55:1.000;57:1.000;77:1.000;90:1.000,True,True,False,False
+130,17:50,HCD,D,6 38,False,1,90,nominal_cyclic_benchmark,1.5000,1.0000,1.0000,4,55:2.000;90:2.000;57:1.000;77:1.000,True,True,False,False
+130,17:50,HCD,D,6 38,False,1,90,history_only,1.5000,1.0000,1.0000,4,55:4.000;90:4.000;57:2.500;77:2.500,True,True,False,False
+130,17:50,HCD,D,6 38,False,1,90,linemate_completion_only,2.5000,0.7500,1.0000,4,55:1.000;57:1.000;77:1.000;90:1.000,True,True,False,False
+130,17:50,HCD,D,6 38,False,1,90,completion_plus_cyclic_when_pure,1.5000,1.0000,1.0000,4,55:2.000;90:2.000;57:1.000;77:1.000,True,True,False,False
+133,17:47,HCD,D,38 90,True,UNKNOWN,55,roster_uniform,2.5000,0.7500,1.0000,4,6:1.000;55:1.000;57:1.000;77:1.000,True,True,False,False
+133,17:47,HCD,D,38 90,True,UNKNOWN,55,nominal_cyclic_benchmark,2.5000,0.7500,1.0000,4,6:1.000;55:1.000;57:1.000;77:1.000,True,True,False,False
+133,17:47,HCD,D,38 90,True,UNKNOWN,55,history_only,2.0000,1.0000,1.0000,4,55:2.500;57:2.500;77:2.500;6:1.000,True,True,False,False
+133,17:47,HCD,D,38 90,True,UNKNOWN,55,linemate_completion_only,1.5000,1.0000,1.0000,4,6:3.000;55:3.000;57:1.000;77:1.000,True,True,False,False
+133,17:47,HCD,D,38 90,True,UNKNOWN,55,completion_plus_cyclic_when_pure,1.5000,1.0000,1.0000,4,6:3.000;55:3.000;57:1.000;77:1.000,True,True,False,False
+141,17:39,FRI,D,27 77,True,UNKNOWN,3,roster_uniform,2.5000,0.7500,1.0000,4,3:1.000;5:1.000;7:1.000;12:1.000,True,True,False,False
+141,17:39,FRI,D,27 77,True,UNKNOWN,3,nominal_cyclic_benchmark,2.5000,0.7500,1.0000,4,3:1.000;5:1.000;7:1.000;12:1.000,True,True,False,False
+141,17:39,FRI,D,27 77,True,UNKNOWN,3,history_only,3.5000,0.5000,1.0000,4,7:2.500;12:2.500;3:1.000;5:1.000,True,True,False,False
+141,17:39,FRI,D,27 77,True,UNKNOWN,3,linemate_completion_only,1.5000,1.0000,1.0000,4,3:3.000;5:3.000;7:1.000;12:1.000,True,True,False,False
+141,17:39,FRI,D,27 77,True,UNKNOWN,3,completion_plus_cyclic_when_pure,1.5000,1.0000,1.0000,4,3:3.000;5:3.000;7:1.000;12:1.000,True,True,False,False

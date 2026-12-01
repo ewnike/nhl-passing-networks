@@ -1,0 +1,110 @@
+{
+  "experiment": "G06_P1_rolling_change_linemate_completion_v1",
+  "created_utc": "2026-12-01T19:56:32.499322+00:00",
+  "experiment02_reference": "docs/reid/G06_P1_shift_aware_prior_holdout_v1_summary.json",
+  "source_sha256": {
+    "data/pilots/G06_P1/G06_player_linemates_roles_TOI_template_v2.csv": "316e5320fa4c5e2d1986f11f451b72ccdffd47c154f9bdc0f69e8d2f137369b6",
+    "data/sihf/swiss_nl_2026_finals_game_rosters_v1.csv": "8a849169f0bc660790cf2f3aa316c711310a4558d33c7b0dc9490b136f2f1722",
+    "data/pilots/G06_P1/G06_P1_candidate_matchup_intervals_v3.csv": "707001eef7067df4ffc12ba438babbcb6c87d640fadc9f3c3346970cd47d5dc0",
+    "data/pilots/G06_P1/G06_P1_synchronization_anchors_v3.csv": "e22ae71a48a5812ffe19a972eeb9e337d85e78b7cee8af52466b3e8661f23291"
+  },
+  "experiment02_script_sha256": "6012563ef01bf11e011eb32b15b2be018073912e768308bbc1e37fc6fa8843fb",
+  "experiment02_summary_sha256": "b23ebf040e319eff3b65386ebe7b00ae0415f5f82f6c09ee658b8767ad745ab7",
+  "train_elapsed_half_open": [
+    0,
+    90
+  ],
+  "exploratory_holdout_elapsed_half_open": [
+    90,
+    151
+  ],
+  "prior_holdout_errors_were_reviewed_before_experiment03": true,
+  "scored_incoming_players": 12,
+  "methods": {
+    "roster_uniform": "Direct preserved Experiment 02 method",
+    "nominal_cyclic_benchmark": "Direct preserved Experiment 02 method",
+    "history_only": "Direct preserved Experiment 02 method",
+    "linemate_completion_only": "Forward: 1 present -> +0.75, 2 -> +3.0; defense: 1 -> +2.0. No exclusions.",
+    "completion_plus_cyclic_when_pure": "Completion bonus plus +1 next-rank bonus ONLY if before unit is a pure nominal line or pair"
+  },
+  "metrics": {
+    "roster_uniform": {
+      "incoming_player_cases": 12,
+      "mean_rank_tie_aware": 3.75,
+      "expected_recall_at_3_tie_aware": 0.5417,
+      "expected_recall_at_5_tie_aware": 0.7778,
+      "known_incoming_excluded": 0
+    },
+    "nominal_cyclic_benchmark": {
+      "incoming_player_cases": 12,
+      "mean_rank_tie_aware": 2.375,
+      "expected_recall_at_3_tie_aware": 0.8333,
+      "expected_recall_at_5_tie_aware": 0.9444,
+      "known_incoming_excluded": 0
+    },
+    "history_only": {
+      "incoming_player_cases": 12,
+      "mean_rank_tie_aware": 4.875,
+      "expected_recall_at_3_tie_aware": 0.3333,
+      "expected_recall_at_5_tie_aware": 0.6167,
+      "known_incoming_excluded": 0
+    },
+    "linemate_completion_only": {
+      "incoming_player_cases": 12,
+      "mean_rank_tie_aware": 2.8333,
+      "expected_recall_at_3_tie_aware": 0.75,
+      "expected_recall_at_5_tie_aware": 0.8889,
+      "known_incoming_excluded": 0
+    },
+    "completion_plus_cyclic_when_pure": {
+      "incoming_player_cases": 12,
+      "mean_rank_tie_aware": 1.9167,
+      "expected_recall_at_3_tie_aware": 0.9583,
+      "expected_recall_at_5_tie_aware": 1.0,
+      "known_incoming_excluded": 0
+    }
+  },
+  "human_event_clock_boundaries_elapsed_s": [
+    99,
+    100,
+    109,
+    118,
+    130,
+    133,
+    141
+  ],
+  "human_clock_boundary_uncertainty_sensitivity": {
+    "0": {
+      "candidate_uncertain_elapsed_seconds": 7,
+      "heldout_elapsed_seconds": 61,
+      "fraction": 0.1148,
+      "boundary_clocks_are_human_supplied": true,
+      "future_player_IDs_used": false
+    },
+    "1": {
+      "candidate_uncertain_elapsed_seconds": 19,
+      "heldout_elapsed_seconds": 61,
+      "fraction": 0.3115,
+      "boundary_clocks_are_human_supplied": true,
+      "future_player_IDs_used": false
+    },
+    "2": {
+      "candidate_uncertain_elapsed_seconds": 29,
+      "heldout_elapsed_seconds": 61,
+      "fraction": 0.4754,
+      "boundary_clocks_are_human_supplied": true,
+      "future_player_IDs_used": false
+    }
+  },
+  "caveats": [
+    "An exploratory diagnostic after examining the original G06 holdout; not a fresh held-out performance claim",
+    "Previous lineup and occurrence/exact time of unit change are human oracle inputs, not inferred from video",
+    "True incoming jersey/after lineup is ONLY accessed for scoring, not candidate ranking",
+    "Line roles are nominal and may differ from actual on-ice combinations",
+    "Timing tolerance counts uncertain seconds around human clock boundaries; does not estimate player shift times",
+    "All same-team role-unit candidates remain; no hard player exclusion",
+    "No inference that absence from broadcast view means OFF ICE",
+    "Tie-aware Recall@3 and @5 are fractional candidate-ranking diagnostics, not calibrated probability",
+    "Small correlated events from one opening segment; G07 strictly untouched"
+  ]
+}
