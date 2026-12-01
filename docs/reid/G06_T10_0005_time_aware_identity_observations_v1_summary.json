@@ -1,0 +1,40 @@
+{
+  "experiment": "G06_T10_0005_time_aware_identity_observations_v1",
+  "created_utc": "2026-12-01T18:57:34.758165+00:00",
+  "scope": "G06 P1 T10:0005 only; source video 122-137.7 seconds",
+  "target_player": {
+    "team": "HCD",
+    "jersey": 96,
+    "sihf_id": "154648"
+  },
+  "rows_total": 156,
+  "raw_observed_rows": 153,
+  "missing_observations_in_gate_window": 3,
+  "verified_anchor_frames": [
+    3801,
+    3804,
+    3807,
+    3810,
+    3813
+  ],
+  "identity_status_counts": {
+    "UNASSIGNED": 126,
+    "HUMAN_VERIFIED": 5,
+    "IDENTITY_HELD_UNASSIGNED": 25
+  },
+  "first_conflict_video_seconds": 127.6,
+  "identity_reassignments": 0,
+  "note": "HUMAN_VERIFIED is limited to five anchors. Gate HOLD prevents any propagation. Manual on-ice oracle is independent context, NOT predicted by camera visibility. No #96 reacquisition or post-collision #77 identity is asserted.",
+  "input_sha256": {
+    "local_artifacts/reid/G06_P1_cached_player_tracklets_v1/track_observations.csv": "ab611e8fd4c5d6a847767a9e1d174e7ff10c0eaebaecae97a7bd899a59713795",
+    "local_artifacts/reid/G06_P1_T10_0005_color_gate_v1/frame_decisions.csv": "c1453c038429b10e8091416baa2eaaf65b855021cc989cf34ace8b59ffaf1708",
+    "local_artifacts/reid/G06_P1_T10_0005_color_gate_v1/audit_summary.json": "a9687dfac04ef1263c5aa3f624e8b5e506567dccec24c598a7b0c6d091e76964",
+    "docs/reid/G06_T10_0005_anchor_human_verification_2026-11-30.md": "cc1fa41594478eb0bf10d6a9823a0a15816c028626e1c585f72db6f622766e37",
+    "data/sihf/swiss_nl_2026_finals_game_rosters_v1.csv": "8a849169f0bc660790cf2f3aa316c711310a4558d33c7b0dc9490b136f2f1722",
+    "data/pilots/G06_P1/G06_P1_candidate_matchup_intervals_v3.csv": "707001eef7067df4ffc12ba438babbcb6c87d640fadc9f3c3346970cd47d5dc0"
+  },
+  "output_csv_path": "docs/reid/G06_T10_0005_time_aware_identity_observations_v1.csv",
+  "original_data_modified": false,
+  "g07_opened": false,
+  "output_csv_sha256": "a1321b0fc91e534fce1d54a8331e6aaee2e901c2b0221b40529251c5d6be1ceb"
+}
