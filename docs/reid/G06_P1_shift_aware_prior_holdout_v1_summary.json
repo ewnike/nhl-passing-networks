@@ -1,0 +1,63 @@
+{
+  "experiment": "G06_P1_shift_aware_prior_holdout_v1",
+  "created_utc": "2026-12-01T19:39:38.571502+00:00",
+  "train_elapsed_interval_half_open": [
+    0,
+    90
+  ],
+  "heldout_elapsed_interval_half_open": [
+    90,
+    151
+  ],
+  "first_live_MP4_offset_seconds": 3,
+  "source_sha256": {
+    "data/pilots/G06_P1/G06_player_linemates_roles_TOI_template_v2.csv": "316e5320fa4c5e2d1986f11f451b72ccdffd47c154f9bdc0f69e8d2f137369b6",
+    "data/sihf/swiss_nl_2026_finals_game_rosters_v1.csv": "8a849169f0bc660790cf2f3aa316c711310a4558d33c7b0dc9490b136f2f1722",
+    "data/pilots/G06_P1/G06_P1_candidate_matchup_intervals_v3.csv": "707001eef7067df4ffc12ba438babbcb6c87d640fadc9f3c3346970cd47d5dc0",
+    "data/pilots/G06_P1/G06_P1_synchronization_anchors_v3.csv": "e22ae71a48a5812ffe19a972eeb9e337d85e78b7cee8af52466b3e8661f23291"
+  },
+  "counts": {
+    "train_unit_change_events": 14,
+    "heldout_unit_change_events": 9,
+    "train_incoming_players": 16,
+    "heldout_incoming_players": 12,
+    "heldout_mixed_prior_unit_events": 4,
+    "heldout_ambiguous_prior_rank_events": 2
+  },
+  "methods": {
+    "roster_uniform": "All other eligible players of same team/forward-or-defense unit tied equally",
+    "nominal_cyclic_benchmark": "Naive rank k->k+1 candidate boost, never a hard constraint or validated rotation rule",
+    "history_only": "Pseudocount+observed TRAIN-only incoming line-rank frequencies, with a conditional previous-line term"
+  },
+  "metrics": {
+    "roster_uniform": {
+      "incoming_jersey_observations": 12,
+      "mean_rank_tie_aware": 3.75,
+      "expected_recall_at_3_tie_aware": 0.5417,
+      "expected_recall_at_5_tie_aware": 0.7778
+    },
+    "nominal_cyclic_benchmark": {
+      "incoming_jersey_observations": 12,
+      "mean_rank_tie_aware": 2.375,
+      "expected_recall_at_3_tie_aware": 0.8333,
+      "expected_recall_at_5_tie_aware": 0.9444
+    },
+    "history_only": {
+      "incoming_jersey_observations": 12,
+      "mean_rank_tie_aware": 4.875,
+      "expected_recall_at_3_tie_aware": 0.3333,
+      "expected_recall_at_5_tie_aware": 0.6167
+    }
+  },
+  "caveats": [
+    "Only previous manually reviewed on-ice unit and knowledge that a unit change occurs are provided at each evaluation event; not an automatic on-ice estimator",
+    "Nominal role ranks derived from post-hoc human sheet are contextual oracle metadata",
+    "All heldout changes strictly >=90 seconds; no held-out outcomes used to train history",
+    "Conditional next-player ranking, not probability of substitution, timing, or on-ice status",
+    "Scores and tie-adjusted top-k metrics are not calibrated player probabilities",
+    "Event samples are clustered within one 151-second G06 segment; not independent trials",
+    "An unknown/mixed prior group does not cause exclusions; all eligible same-unit players remain candidates",
+    "No inference of OFF from loss of broadcast camera visibility",
+    "No G07 access, no model inference, no modification to historical data"
+  ]
+}
