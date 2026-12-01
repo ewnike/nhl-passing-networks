@@ -56,3 +56,14 @@ The earlier cached-table audit reports observations for `T10:0059` from **128.3 
 4. For future spatial gates, retain real detections and reject/hold **identity associations**, not boxes; introduce physical rink constraints only after calibration quality and camera-change tests.
 
 **Integrity:** Original video, detections, models, registry, earlier reviewed identities and G07 were not modified by the visual inspection.
+
+## Follow-up verification — overlapping annotation at 128.3 s
+
+**Resolved after direct inspection of the uploaded exported MP4 and the exact renderer source.**
+
+- The renderer's `overlay()` iterates both track UIDs, drawing a box whenever that UID exists in the frame-specific cached row dictionary. It does **not** suppress `T10:0059` until 128.6 s.
+- The video frames are sampled from source indices 3801 to 3891 at stride 3. The exported frame at **128.3 s / source frame 3849** visibly contains **both** cyan `T10:0005` and magenta `T10:0059` boxes and overlapping text labels.
+- The previously reported later *apparent* magenta onset is a **visibility/overlap impression**, not a documented delayed detection or renderer timing bug. The overlapping boxes have IoU 0.266 at 128.3 s; relative separation grows later.
+- Thus the earlier **timing/overlay QA item is resolved** for 128.3 s. No need to rerun tracking or regenerate video. This does **not** prove the magenta observation at 128.3 s uniquely corresponds to #96, nor that the entire trajectory connects automatically to the verified 127.0 s anchor.
+
+**Scientific status unchanged:** Original #96 anchor verified at 127.0 s; visually reported #96 reacquisition candidate at 128.7 s; exact physical identity continuity and the other player's specific jersey number remain unverified.
