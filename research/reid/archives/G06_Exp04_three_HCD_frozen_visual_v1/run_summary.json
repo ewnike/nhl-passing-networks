@@ -1,0 +1,30 @@
+{
+  "experiment": "G06_Exp04_three_HCD_frozen_visual_v1",
+  "created_utc": "2026-12-02T00:10:03.209116+00:00",
+  "status": "exploratory_reviewer_selected_three_identity_visual_comparison_only",
+  "checkpoint_sha256": "e7b829adfffe1d0edbe3b10407e2171d2a59b00f9490549915b30c70f272b809",
+  "reference_archive_manifest_sha256": "c4760bcd303208cfa8f254fc629c14c0208db2f8be597393110a902b48ee24d8",
+  "train_split_sha256": "1463f8ea50c1e18da1e581665ddb8e499a335cae2d43854fe59458f8cd31bbe3",
+  "original_track_csv_sha256": "ab611e8fd4c5d6a847767a9e1d174e7ff10c0eaebaecae97a7bd899a59713795",
+  "original_seed_sha256": "8125771dd293ab356421a864fe21624c54712473a87b93d0286490e087139ba4",
+  "n_reference_crops": 72,
+  "n_G06_probe_crops": 5,
+  "n_saved_cosine_values": 360,
+  "n_rank_rows": 15,
+  "scoring": "single G06 probe crop vs each G01-G05 ref; mean top three individual-crop cosine similarities per identity",
+  "scores_not_probabilities": true,
+  "reviewer_anchor_agreement": 0,
+  "n_verified_anchor": 1,
+  "n_other_reviewed_probes": 4,
+  "g07_image_files_accessed": false,
+  "limitations": [
+    "Human-selected three-player shortlist, not blind 38-player evaluation",
+    "Only one previously inspected independently verified anchor",
+    "Other four human single-frame labels are exploratory, not continuity-certified",
+    "The #96 candidate at 128.7s is not an established automatic track stitch",
+    "Three players share the seed line and are all HCD; seed, color and line-presence priors cannot separate them",
+    "This study does NOT test shift-aware fusion or automatic substitution detection",
+    "Full gallery and probe similarity arrays from Nov 27 were not previously persisted",
+    "No model retraining, detector/tracker inference, or modification of historical outputs"
+  ]
+}
