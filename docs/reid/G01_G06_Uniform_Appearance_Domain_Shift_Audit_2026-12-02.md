@@ -38,6 +38,23 @@ Among HCD training crops: blue 1,771/2,764 (**64.1%**); yellow 993/2,764 (**35.9
 
 This is a **plausible** source of transfer difficulty, **not yet a demonstrated cause** of the 25.26% overall V2 top-1 result. The model also learns same-team negatives, uses mild color jitter that mostly preserves jersey hue, and sees multiple games for many identities. Its embeddings are not a simple color lookup.
 
+## Frozen V2 G06 team-stratified results — December 2
+
+The researcher ran the existing **read-only** `python -u scripts/reid/diagnose_reid_g06_v2_per_player.py` against the unchanged epoch-6 frozen ResNet18 checkpoint and submitted the console output:
+
+- Frozen full 45-identity gallery: 1,045 reference crops (up to 24 per training identity); 1,045 G06 query crops; **264/1,045 = 25.26% top-1**, **56.75% top-5**.
+- **HCD `101151`: 146/489 = 29.86% top-1.**
+- **FRI `103138`: 118/556 = 21.22% top-1.**
+- Raw team gap: **8.64 percentage points** lower for FRI. These are crop-weighted descriptive statistics, not an independent hypothesis test; same-player/time crops are correlated.
+- HCD #21 Julian Parrée: **0/28 top-1** (42.9% top-5); HCD #36 Simon Knak: **0/21 top-1** (33.3% top-5). Both had yellow training images in G02/G04, indicating that **unseen G06 HCD uniform alone** cannot explain their failures.
+- FRI #23 Samuel Walser: **0/26 top-1 AND 0% top-5**, indicating an especially severe failure for this identity in the tested 45-way gallery.
+- Most frequent chosen identity: HCD #12 Enzo Guebey **80/1,045** predictions (7.7%). This output distribution is not, by itself, a diagnosis of class bias or a collapsed model.
+- Notable reported confusions include **FRI Reto Berra → HCD Sandro Aeschlimann** (11) and **HCD Julian Parrée → HCD Enzo Guebey** (7). The first is a *goalie-to-goalie* confusion; goalie uniforms/equipment require separate analysis.
+
+**Critical methodological correction before interpreting the uniform hypothesis:** The dataset uses `detection_class` and apparently contains both skater and goalie crops. Therefore the team-level 489/556 counts must **not** automatically be treated as yellow/blue *skater jersey* counts. A clean test first audits `detection_class` by game and team, then evaluates skater-only results separately from goalies, with exactly the same checkpoint/gallery procedure. We do not yet know the skater-only HCD–FRI gap. Previous grouping by team/game jersey is *game-level metadata applied to a mixture of player categories*, not individual pixel labels.
+
+These outputs are consistent with an FRI uniform-domain-shift hypothesis, **but do not demonstrate** that FRI's unseen blue G06 jerseys caused the performance gap. Camera viewpoint, label/image selection, identity-specific representation, goalie data, and other factors may contribute. No G07 image accessed, and no changes were made to frozen sources or models.
+
 ## Same-team HCD collision countercheck
 
 The same evidence cannot be used to claim that the selected HCD #21/#36/#96 collision errors were caused by unseen G06 HCD uniforms: HCD wore yellow in training G02 and G04 and again in G06. The sample counts were:
