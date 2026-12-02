@@ -17,6 +17,18 @@
 9. User insight: folded, partially tucked or twisted jerseys can change apparent digits (e.g., FRI #22 may visually resemble #66). Three ROI predictions from one frame are **correlated**, not independent observations. A jersey number may be illegible; `UNKNOWN`/abstention is essential. Camera out-of-view does NOT mean off ice.
 10. An independent prior-fusion direction is available from earlier G06 human shift logs. Read-only G06 validation census around three manual events reported: HCD #90 entering video 133s: 19 nearby labeled skater crops, **0** of entrant; HCD #55 136s: 29 nearby / **2 entrant crops**; FRI #3 144s: 21 nearby / **3 entrant crops** (3-s window). These are manual oracle substitution times and not an operational shift detector; do not claim automated causal fusion accuracy. Experiment 03 rolling completion was exploratory after previous holdout inspection and cannot be treated as a fresh independent test.
 
+## Addendum — code literacy and AWS FiftyOne pipeline (priority for December 2)
+
+The researcher wants to learn the *structure* of the Python code and make a reasoned decision about using the existing **AWS EC2/Voxel51 FiftyOne installation** in a real end-to-end pipeline. Do not assume that a dataset or an installed plugin is a validated workflow.
+
+**Begin with an approachable, read-only code map:** (1) HockeyAI detector `scripts/hockeyai/run_g01_botsort_experiment_06d3.py` (seven class YOLO detector; our tracking runs use **player and goalie classes 4 and 3**), (2) BoT-SORT temporary track IDs, (3) frozen ResNet18 training `scripts/reid/reid_pk_batchhard_v2.py`, (4) G06 frozen visual experiment `scripts/reid/g06_exp04_three_hcd_visual_v1.py`, and (5) independent hockey PARSeq model and uncertainty. Explain imports, functions, classes, CSV schemas, CLI entrypoint and why temporary track IDs are not verified SIHF identities. Create a short code glossary/report explanation.
+
+**Important skates distinction:** Our specific HockeyAI YOLO model **does not have a skate-detection class**: classes are center ice, faceoff, goal, goaltender, player, puck, and referee. A **bottom-center point on a player box** is sometimes called a `foot` point in our `scripts/reid/g06_geometry_rerank_v2.py` (actual code: `foot(b) = ((x1+x2)/2, y2)`). This is an approximate *pixel location* near a player's feet/skates, **not a separately detected pair of skates, validated ice-contact point, or calibrated rink coordinate**. The box can move with camera pan or be truncated. Distinguish it from HockeyRink landmark-based rink calibration, which is separately not yet validated.
+
+**FiftyOne architecture decision:** Confirm read-only current EC2 installation/dataset/plugin/media health and permission boundaries; do not modify original restored research datasets or weaken plugin dataset restrictions. Proposed flow: checksummed videos/crops in S3 → detection and tracking (versioned) → candidate Re-ID/OCR (independent frozen-model outputs) → **AWS FiftyOne human QA on versioned review datasets** → explicit human-reviewed identity or UNKNOWN and pass-event exports → pandas/NetworkX passing networks; GitHub for code/protocols and S3 for source/evidence. Choose Mac versus EC2 compute based on media access, reproducibility, dependencies and teammate workflow, not simply because FiftyOne is on EC2. One small round-trip with an exported event, full source-frame/time provenance, and immutable originals should validate this decision.
+
+**Order adjustment:** Start with the code tour + EC2 FiftyOne pipeline/data boundaries; proceed to the saved G06 PARSeq contact-sheet review and frozen feature-dependence study. The capstone's auditable **passing-event CSV for teammates** remains a parallel essential deliverable and should not wait for perfect Re-ID. No new model training, no G07 images, no repeat inference, no need for any command tonight.
+
 ## December 2 ordered work plan
 
 **A. Review actual number visibility before new OCR.**
@@ -47,4 +59,4 @@
 - Do not mistake an appearance model's learning objective for demonstrated equipment/number/gait feature acquisition.
 - Give clear report-ready interpretations while preserving rigorous caveats. User is on a deadline; prefer small, decisive steps, not endless audits.
 
-**First proposed action tomorrow:** verify contact sheet status and view already-saved G06 OCR crops, then audit G06 validation view coverage. Do not ask the user to run a command tonight.
+**First proposed action tomorrow:** begin with a concise code tour and read-only AWS FiftyOne pipeline inventory, then review the existing G06 OCR contact sheet and audit G06 crop/view coverage. Do not ask the user to run a command tonight.
