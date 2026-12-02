@@ -10,7 +10,7 @@ Bounded inference; output in a NEW exclusive local_artifacts directory:
 Uses the unchanged, safely loaded Koshkina/Elder hockey-fine-tuned PARSeq
 checkpoint and original G04 inference code. Uses the same five cached G06 P1
 player detections and 4% player-box padding as Experiment 04 frozen Re-ID.
-The results are exploratory: labels for four of five probes are human reports,
+Pillow JPEG decoding may differ slightly from the earlier OpenCV input.\nThe results are exploratory: labels for four of five probes are human reports,
 only one is an independently verified anchor, and this is an oracle-informed
 three-person shortlist. No auto jersey-region localization, no calibration,
 no proposed end-to-end fusion accuracy. No retraining, no G07 image opening,
@@ -162,20 +162,22 @@ def preflight():
 
 
 def crop_player(frame_image, box):
-    import cv2
+    # Use Pillow, already available in the isolated PARSeq environment.
+    # Preserve exactly the prior Exp04 4%-padded *box coordinates*. JPEG
+    # decoders can differ slightly in RGB pixels; this is an exploratory OCR
+    # pilot and not a claim of pixel-identical OpenCV/Pillow input.
     from PIL import Image
 
-    frame = cv2.imread(str(frame_image))
-    require(frame is not None, "Cannot decode source JPEG: " + str(frame_image))
-    h, w = frame.shape[:2]
+    with Image.open(frame_image) as im:
+        frame = im.convert("RGB")
+    w, h = frame.size
     x1, y1, x2, y2 = (float(box[k]) for k in ("x1", "y1", "x2", "y2"))
     pad = 0.04 * max(y2 - y1, x2 - x1)
     left, top = max(0, int(x1 - pad)), max(0, int(y1 - pad))
     right, bottom = min(w, int(x2 + pad)), min(h, int(y2 + pad))
     require(right - left >= 12 and bottom - top >= 15,
             "Reviewed player crop too small for original experiment")
-    crop_rgb = cv2.cvtColor(frame[top:bottom, left:right], cv2.COLOR_BGR2RGB)
-    return Image.fromarray(crop_rgb), (left, top, right, bottom)
+    return frame.crop((left, top, right, bottom)), (left, top, right, bottom)
 
 
 def write_exclusive_csv(path, rows):
