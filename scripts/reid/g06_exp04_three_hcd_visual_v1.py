@@ -23,9 +23,11 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scripts.reid import reid_pk_batchhard_v2 as v2
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from scripts.reid import reid_pk_batchhard_v2 as v2
 SPLITS = ROOT / "local_artifacts/reid/triplet_baseline_v1"
 CHECKPOINT = ROOT / "local_artifacts/reid/reid_pk_batchhard_v2/best_model.pt"
 TRACKS = ROOT / "local_artifacts/reid/G06_P1_cached_player_tracklets_v1/track_observations.csv"
