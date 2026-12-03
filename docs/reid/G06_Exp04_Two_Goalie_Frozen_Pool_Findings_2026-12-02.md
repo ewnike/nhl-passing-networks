@@ -61,6 +61,14 @@ The researcher uploaded four exact G06 `verified_crops/G06/101791/` JPEG images 
 
 **Implication:** Before retraining or changing candidate constraints, record jersey readability, equipment visibility, view, pose, pixel dimensions, blur, and background proximity across a *preselected* set of Berra and Aeschlimann G06 crops. Review source frames around 053 and 113 to verify context and labels; in particular avoid automatically treating human annotation or detector class as infallible. Leave ground truth unchanged absent independent evidence. A later frozen-model paired mask/control diagnostic can test sensitivity to particular regions; source-image review alone establishes **correlation, not mechanism**.
 
+## Researcher source-footage confirmation and display-quality observation
+
+**Researcher follow-up (2026-12-02):**
+- For **the first of the four selected uploaded crops (G06 frame 053)**, the researcher compared with the original image/footage and **confirmed the goalie is Reto Berra**. The earlier assistant's suggestion that it could be an ordinary skater is **superseded for frame 053**. This remains a human-source review, not an independent audit of all saved labels.
+- For **the last selected crop (G06 frame 113)**, the researcher observed that Berra appears *less out of focus in the supplied/viewed crop* than in the original image. This is a **subjective display/visual comparison**, not evidence that the original pixel data was changed or that the identity label was wrong. Preview scale, crop framing, and image display can affect perceived sharpness; no cause has been established.
+- Do **not** infer the last crop is mislabeled from blur, apparent leg shape, or an earlier assistant impression. If its identity is material to a claim, compare the exact source frame/nearby footage and record the researcher's evidence separately.
+- These corrections strengthen the case for examining **visibility of Berra's front jersey number** in previously correct frames 068/075 and running a predeclared number-mask vs area-matched control, while keeping frozen model, gallery, and all original labels unchanged.
+
 ## Raw result location and next steps
 
 The successful script wrote a new versioned local folder:
