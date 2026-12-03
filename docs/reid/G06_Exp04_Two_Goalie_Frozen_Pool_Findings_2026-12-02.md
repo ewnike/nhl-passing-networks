@@ -38,6 +38,27 @@ The trained embedding's identification errors are **asymmetric** between the two
 - No change to historical labels should be made just because frozen model predictions disagree. Review source images and identity evidence independently before discussing mislabeling.
 - G07 remains protected and must not be used in tuning.
 
+## Human-facing visual review of four actual G06 Berra crops (December 2)
+
+The researcher uploaded four exact G06 `verified_crops/G06/101791/` JPEG images for side-by-side review. The assistant inspected those images **directly**, not generic internet pictures. **Original images remain with the researcher; the images were not committed to GitHub in this update.** All four carry the previously human-reviewed Reto Berra label; the tiny crops by themselves cannot independently establish the SIHF identity or the underlying detector class.
+
+| G06 frame | Classification in paired frozen V2 2-goalie study | Image dimensions | Berra cosine to normalized centroid | Aeschlimann cosine | Berra minus Aeschlimann |
+|---:|---|---|---:|---:|---:|
+| 053 | Wrong | 73 × 121 px | 0.407534778 | 0.516206622 | −0.108671844 |
+| 068 | Correct | 123 × 111 px | 0.706023633 | 0.540818155 | +0.165205479 |
+| 075 | Correct | 109 × 117 px | 0.625746667 | 0.430644095 | +0.195102572 |
+| 113 | Wrong | 54 × 84 px | 0.160549030 | 0.268577546 | −0.108028516 |
+
+**Qualitative impressions from the actual pixels:**
+- **053:** A hunched/bent, oblique view; the small image does not make the large goalie equipment or jersey number unambiguously readable. Needs source-frame review to establish image suitability and independently reconfirm player identity if doubt arises.
+- **068 and 075:** A goalie with visually prominent wide leg pads and other protective equipment, with the goal frame/background visible; larger/wider and somewhat more interpretable crops. The jersey number still cannot be confidently read at this resolution. Thus **number readability is not necessary for every correct model match** in this small review; that is not proof the model actually used equipment features.
+- **113:** Extremely small (54 × 84 px), blurred and/or partly cropped and difficult to interpret; no confident jersey-number reading from this submitted crop. Both goalie similarities are low (0.1605 and 0.2686).
+- The correct images share similar goalie-pose/net context, while the wrong images differ. The model may rely on **equipment, pose, crop quality, goalie positioning/background, or combinations**. The evidence cannot yet assign causal responsibility to any one cue.
+- Crop sizes and aspect ratios differ. The V2 evaluation resizes every image to **256 × 128 pixels** (height × width), potentially rescaling wide goalie-action crops disproportionately. Do not treat sizes as a controlled causal test.
+- This is a **selected two-correct/two-error sample from 23 G06 Berra crops**, not an independent evaluation or statistical demonstration. It also does not address actual Aeschlimann visibility or uniform effects in the other team's images.
+
+**Implication:** Before retraining or changing candidate constraints, record jersey readability, equipment visibility, view, pose, pixel dimensions, blur, and background proximity across a *preselected* set of Berra and Aeschlimann G06 crops. Review source frames around 053 and 113 to verify context and labels; in particular avoid automatically treating human annotation or detector class as infallible. Leave ground truth unchanged absent independent evidence. A later frozen-model paired mask/control diagnostic can test sensitivity to particular regions; source-image review alone establishes **correlation, not mechanism**.
+
 ## Raw result location and next steps
 
 The successful script wrote a new versioned local folder:
