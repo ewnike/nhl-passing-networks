@@ -108,3 +108,17 @@ PY
 ```
 
 After reviewing the inventory, proceed one read-only command at a time. This is a bounded delivery plan, not another exploratory model-development cycle.
+
+
+## December 3 addendum — existing G06 P1 passing notes also contain clock observations
+
+**Source identified and inspected in GitHub:** `data/pilots/G06_P1/passing_piece05_provisional_2026-11-29/`.
+
+- `G06_P1_passing_events_v1_PREVIEW_PIECES01_02_03A_03B_04_05.csv`: **172** human-narrated candidate events; **139** have `game_clock_release_mmss`, **5** have `film_release_time_mmss`, and **none** has `film_receive_time_mmss` or a frame-indexed release time. The five release-time pairs recorded are event 0060 (14:25 / 09:31), 0064 (13:56 / 10:01), 0069 (12:51 / 12:19), 0097 (10:07 / 18:12), and 0143 (03:34 / 29:37), written as game clock / film clock. Their `clock_alignment_status` values need explicit per-row review; **never** promote this file to a verified pass-event dataset or assume all times are synchronized.
+- `G06_P1_lineup_checkpoints_piece05_v1.csv`: **12** later-period human-narrated checkpoints with both `game_clock_mmss` and `film_clock_mmss_as_narrated`. All marked `human_narrated_needs_video_confirmation`. Examples: **07:18 / 21:58**, **06:02 / 24:04**, **05:29 / 27:13**, **01:55 / 33:10**. These are potential timing *navigation aids*, not independently verified clock anchors, and their player lineups should not be automatically propagated through unseen substitutions.
+- `G06_P1_piece05_review_flags_v1.csv`: **13** explicit review issues, including a **03:37** icing restart reportedly at **29:07 film clock**, earlier than the prior **29:40** whistle, and duplicate **00:43.4 / 35:29** whistle/restart film timestamps. Preserve contradictions as separate conflicting evidence.
+- `README_PIECE05.md` says all 172 provisional passing events require video review, and there is an unresolved 11-second period-end transcription gap. **Do not** imply puck or pass verification based on timestamp use.
+
+**Revised time-alignment methodology:** Merge authoritative `G06_P1_synchronization_anchors_v3.csv` with this **separate provisional source** only through a source-and-status preserving ledger. Keep source file/row, game clock, film time, checkpoint type, alignment confidence/verification, whether the video is live, known discontinuity and reviewer notes. Initial 0–151 seconds have independently documented opening and first-whistle anchors; after stoppages use only locally validated paired events and **piecewise clock mapping** with uncertainty. Never extrapolate one constant MP4 offset through stoppages or a narrative conflict.
+
+**Near-term priority remains unchanged:** deliver the verified 10-second `S000:6` Bertschy track and the G06 player-activity evidence ledger, using additional time observations as separate contextual cues. No new puck-possession or passing-event annotation requirement.
