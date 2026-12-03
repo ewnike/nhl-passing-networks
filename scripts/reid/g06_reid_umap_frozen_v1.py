@@ -272,15 +272,18 @@ def run():
               "maximum": float(np.max(values))}
         for key, values in groups.items()
     }
-    wrong_cross_team = sum(
+    # NumPy comparisons can cause sum() to return numpy.int64, which json.dump
+    # cannot serialize by default. Explicitly convert the count to native int.
+    wrong_cross_team = int(sum(
         ranks[i, 0] != truth[i] and
         team_for_id[ids[ranks[i, 0]]] != probes[i]["team_id"]
         for i in range(len(probes))
-    )
+    ))
+    wrong_same_team = int(len(probes) - correct - wrong_cross_team)
     print("Original 256D centroid Euclidean distances:")
     for key, metric in distances.items():
         print(f"  {key}: n={metric['count']}, median={metric['median']:.4f}")
-    print("G06 wrong Top-1: same-team", 1045-correct-wrong_cross_team,
+    print("G06 wrong Top-1: same-team", wrong_same_team,
           "; cross-team", wrong_cross_team)
 
     points = []
@@ -324,7 +327,7 @@ def run():
             "val_csv_sha256": checksum(SPLITS/"val.csv"),
             "reference_images": 1045, "validation_images": 1045, "players": 45,
             "g06_top1": correct, "g06_top5": top5,
-            "wrong_top1_same_team": 1045-correct-wrong_cross_team,
+            "wrong_top1_same_team": wrong_same_team,
             "wrong_top1_cross_team": wrong_cross_team,
             "umap_fit": "G01-G05 reference images only; G06 transformed",
             "umap_parameters": {"metric": "cosine", "n_neighbors": 25,
